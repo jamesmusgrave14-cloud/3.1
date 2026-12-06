@@ -1,9 +1,9 @@
 {
   "meta": {
     "ok": true,
-    "generatedAt": "2026-12-06T13:23:12+00:00",
+    "generatedAt": "2026-12-06T22:45:53+00:00",
     "mode": "broad-live-monitoring-v1",
-    "total": 109,
+    "total": 118,
     "categoryCount": 10,
     "sourceCount": 23,
     "scanWindow": "90d",
@@ -11,52 +11,53 @@
     "maxTotal": 900,
     "byCategory": {
       "Use of AI to tackle crime and public safety": 4,
-      "Cybercrime, malware and model abuse": 29,
+      "Cybercrime, malware and model abuse": 32,
       "RA13 – Terrorism, extremism and radicalisation": 7,
-      "RA09 – AI-enabled fraud, financial crime and exploitation": 15,
-      "Open-source and open-weight model risk": 43,
-      "AI agents and autonomous capability uplift": 6,
-      "RA11 – Image-based abuse, VAWG and interpersonal harms": 2,
+      "RA09 – AI-enabled fraud, financial crime and exploitation": 16,
+      "AI agents and autonomous capability uplift": 8,
+      "Open-source and open-weight model risk": 45,
+      "RA11 – Image-based abuse, VAWG and interpersonal harms": 3,
       "RA14 – Illegal item creation, acquisition and criminal capability uplift": 1,
       "RA11 – Child safeguarding and online protection risks": 2
     },
     "byPriority": {
       "High": 6,
-      "Medium": 103
+      "Medium": 111,
+      "Watch": 1
     },
     "rejectCounts": {
-      "no_harm_signal": 71,
-      "outside_window": 663,
-      "no_ai_signal": 34,
-      "no_matching_category": 342,
-      "duplicate": 8
+      "no_harm_signal": 75,
+      "outside_window": 660,
+      "no_ai_signal": 31,
+      "no_matching_category": 400,
+      "duplicate": 6
     },
     "errors": {},
     "semanticMode": "local_hash_similarity"
   },
   "briefing": {
-    "generatedAt": "2026-12-06T13:23:12+00:00",
-    "headline": "109 items retained; 6 high priority; 6 UK-relevant.",
+    "generatedAt": "2026-12-06T22:45:53+00:00",
+    "headline": "118 items retained; 6 high priority; 6 UK-relevant.",
     "top_categories": [
       [
         "Open-source and open-weight model risk",
-        43
+        45
       ],
       [
         "Cybercrime, malware and model abuse",
-        29
+        32
       ],
       [
         "RA09 – AI-enabled fraud, financial crime and exploitation",
-        15
+        16
+      ],
+      [
+        "AI agents and autonomous capability uplift",
+        8
       ],
       [
         "RA13 – Terrorism, extremism and radicalisation",
         7
-      ],
-      [
-        "AI agents and autonomous capability uplift",
-        6
       ],
       [
         "Use of AI to tackle crime and public safety",
@@ -64,7 +65,7 @@
       ],
       [
         "RA11 – Image-based abuse, VAWG and interpersonal harms",
-        2
+        3
       ],
       [
         "RA11 – Child safeguarding and online protection risks",
@@ -74,33 +75,36 @@
     "top_watchlist_hits": [
       [
         "Open-source / open-weight models",
-        44
-      ],
-      [
-        "Deepfake tools",
-        16
+        47
       ],
       [
         "AI agents",
-        16
+        18
+      ],
+      [
+        "Deepfake tools",
+        17
       ],
       [
         "Grok",
-        1
+        2
       ]
     ],
     "top_clusters": [
       {
         "id": "cc7d9b1d325425b6",
         "title": "Watchlist: Open-source / open-weight models",
-        "count": 43,
-        "category": "Open-source and open-weight model risk",
-        "latest": "2026-12-04T23:33:36+00:00",
+        "count": 46,
+        "category": "Cybercrime, malware and model abuse",
+        "latest": "2026-12-06T16:27:55-05:00",
         "first_seen": "2026-09-08T07:00:00+00:00",
         "uk_count": 0,
         "highest_score": 12,
         "item_ids": [
+          "207c1d1a5110938d",
+          "d317eba432a905d0",
           "eb6dcb88d9cb84a1",
+          "90ea5dfb58d32b48",
           "ca9d0186905700a7",
           "cbf0c7b096700de1",
           "bf8551be293a688e",
@@ -108,11 +112,9 @@
           "e4cdb42ba2609a04",
           "05dd2cadd257436d",
           "27b137e385f4012a",
-          "d81c852be72707db",
+          "8cfd60ad3573c694",
           "50d2c2f745a2de4c",
-          "087914275598dced",
           "2bb03f8671654f5d",
-          "f16ca61e06dc0c35",
           "7d998293cb8fca2d",
           "59a9af6b95859d09",
           "82a214efe197334a",
@@ -128,22 +130,56 @@
           "5eb76b61942ed54d",
           "a49c77743a9788ad",
           "038d75429ec54aa4",
-          "f2e94ea60e4aa406",
-          "7aa3742214f0d492"
+          "f2e94ea60e4aa406"
         ],
         "top_titles": [
+          "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+          "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
           "Alibaba Releases Its First Open-Weight Qwen4 Model",
+          "DeepSeek Weighs Limits on Open-Weight AI Releases",
           "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
-          "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-          "DeepSeek may keep its most powerful AI models closed-source for safety",
-          "Amazon unveils open-weight AI model, Nvidia to expand model lineup — CNBC",
-          "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers"
+          "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits"
+        ]
+      },
+      {
+        "id": "9c161bc0de250b44",
+        "title": "Watchlist: AI agents",
+        "count": 15,
+        "category": "Cybercrime, malware and model abuse",
+        "latest": "2026-12-06T21:10:09+00:00",
+        "first_seen": "2026-09-15T07:00:00+00:00",
+        "uk_count": 1,
+        "highest_score": 14,
+        "item_ids": [
+          "d15740c7fdcb2561",
+          "aed3d50e5d3fa957",
+          "782fcb1b6324bc55",
+          "095a84b93410855a",
+          "fa1e6122e559bf08",
+          "ab0905a81ffe8a93",
+          "7216980aaf02631d",
+          "74be29eb3387abd0",
+          "bbcc83ebc243559b",
+          "e37031899ff10205",
+          "7fc9e72e9f7e6bc9",
+          "9259cf87e7c93909",
+          "6f8408e1836ffb78",
+          "4a3b7eaf4c1c3ea5",
+          "7f9cb6ddb55f230e"
+        ],
+        "top_titles": [
+          "Ask HN: Any Prompt Injection?",
+          "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+          "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+          "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+          "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
+          "HPE Expands Self-Driving Networking with Agentic AI, Autonomous Operations & Edge Security Innovations"
         ]
       },
       {
         "id": "8b5dc9c80dead8a5",
         "title": "Watchlist: Deepfake tools",
-        "count": 14,
+        "count": 15,
         "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
         "latest": "2026-12-05T11:03:26+00:00",
         "first_seen": "2026-09-25T07:00:00+00:00",
@@ -155,9 +191,10 @@
           "a050adcaf3ec760c",
           "b885c47adfda8131",
           "311bd1fac23fd225",
-          "e01c2907fd4bf57d",
+          "4ce7f250d139ede0",
           "52dd2b88c9b4cbb9",
           "67618b69f74856ed",
+          "c09afbb844ca386e",
           "f1cd5e8b0afed505",
           "a8990a4796301d75",
           "a96284b6276a7072",
@@ -171,39 +208,7 @@
           "Voice cloning using artificial intelligence: how to spot fraud and protect our identity",
           "Amazon Polly launches voice cloning: A unique voice for your brand | Amazon Web Services",
           "Mainfreight warns public over AI deepfake scam videos impersonating founder",
-          "AI and fraud: Voice cloning, deepfakes, and digital impersonation"
-        ]
-      },
-      {
-        "id": "9c161bc0de250b44",
-        "title": "Watchlist: AI agents",
-        "count": 12,
-        "category": "AI agents and autonomous capability uplift",
-        "latest": "2026-12-04T17:06:14+05:30",
-        "first_seen": "2026-09-15T07:00:00+00:00",
-        "uk_count": 1,
-        "highest_score": 14,
-        "item_ids": [
-          "782fcb1b6324bc55",
-          "095a84b93410855a",
-          "47721669aeb24616",
-          "7216980aaf02631d",
-          "74be29eb3387abd0",
-          "bbcc83ebc243559b",
-          "e37031899ff10205",
-          "7fc9e72e9f7e6bc9",
-          "9259cf87e7c93909",
-          "6f8408e1836ffb78",
-          "4a3b7eaf4c1c3ea5",
-          "7f9cb6ddb55f230e"
-        ],
-        "top_titles": [
-          "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-          "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-          "Why Agentic AI Needs Network Security Intelligence, Not Just Network Access",
-          "Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions",
-          "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-          "Familiar weaknesses, exploited faster: defending against agentic cyber attacks"
+          "AI Scam Examples: Voice Cloning, Deepfakes, & Impersonation"
         ]
       },
       {
@@ -222,6 +227,24 @@
         "top_titles": [
           "Critical JetBrains TeamCity flaw exploited to hijack build agents",
           "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
+        ]
+      },
+      {
+        "id": "018da3b98d84fbc4",
+        "title": "Watchlist: Grok",
+        "count": 2,
+        "category": "Cybercrime, malware and model abuse",
+        "latest": "2026-11-27T19:42:25+00:00",
+        "first_seen": "2026-11-19T08:00:00+00:00",
+        "uk_count": 0,
+        "highest_score": 9,
+        "item_ids": [
+          "ad4593ce4c48b8ac",
+          "3569488c79bc0c52"
+        ],
+        "top_titles": [
+          "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+          "GAO Bypassed AI Chatbot Safeguards on ChatGPT, Claude, Gemini, Grok; Attack Plans in Under 12 Hours"
         ]
       },
       {
@@ -271,22 +294,6 @@
         "top_titles": [
           "NCSC Annual Review 2026 warns AI-powered malware could target UK critical infrastructure by 2028"
         ]
-      },
-      {
-        "id": "8ef9e2013ad2b5ed",
-        "title": "Cybercrime, malware and model abuse: cyber chief facing",
-        "count": 1,
-        "category": "Cybercrime, malware and model abuse",
-        "latest": "2026-11-03T12:00:00+00:00",
-        "first_seen": "2026-11-03T12:00:00+00:00",
-        "uk_count": 1,
-        "highest_score": 12,
-        "item_ids": [
-          "ec846d82b96ccc72"
-        ],
-        "top_titles": [
-          "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years"
-        ]
       }
     ],
     "highest_priority_items": [
@@ -333,6 +340,13 @@
         "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years"
       },
       {
+        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "category": "Cybercrime, malware and model abuse",
+        "priority": "Medium",
+        "score": 12,
+        "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+      },
+      {
         "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
         "category": "Cybercrime, malware and model abuse",
         "priority": "Medium",
@@ -366,13 +380,6 @@
         "priority": "Medium",
         "score": 12,
         "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
-      },
-      {
-        "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-        "category": "Cybercrime, malware and model abuse",
-        "priority": "Medium",
-        "score": 12,
-        "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
       }
     ],
     "suggested_use": "Use as a triage aid. Verify sources before using in advice, briefings or commissions."
@@ -381,14 +388,17 @@
     {
       "id": "cc7d9b1d325425b6",
       "title": "Watchlist: Open-source / open-weight models",
-      "count": 43,
-      "category": "Open-source and open-weight model risk",
-      "latest": "2026-12-04T23:33:36+00:00",
+      "count": 46,
+      "category": "Cybercrime, malware and model abuse",
+      "latest": "2026-12-06T16:27:55-05:00",
       "first_seen": "2026-09-08T07:00:00+00:00",
       "uk_count": 0,
       "highest_score": 12,
       "item_ids": [
+        "207c1d1a5110938d",
+        "d317eba432a905d0",
         "eb6dcb88d9cb84a1",
+        "90ea5dfb58d32b48",
         "ca9d0186905700a7",
         "cbf0c7b096700de1",
         "bf8551be293a688e",
@@ -396,11 +406,9 @@
         "e4cdb42ba2609a04",
         "05dd2cadd257436d",
         "27b137e385f4012a",
-        "d81c852be72707db",
+        "8cfd60ad3573c694",
         "50d2c2f745a2de4c",
-        "087914275598dced",
         "2bb03f8671654f5d",
-        "f16ca61e06dc0c35",
         "7d998293cb8fca2d",
         "59a9af6b95859d09",
         "82a214efe197334a",
@@ -416,22 +424,56 @@
         "5eb76b61942ed54d",
         "a49c77743a9788ad",
         "038d75429ec54aa4",
-        "f2e94ea60e4aa406",
-        "7aa3742214f0d492"
+        "f2e94ea60e4aa406"
       ],
       "top_titles": [
+        "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
         "Alibaba Releases Its First Open-Weight Qwen4 Model",
+        "DeepSeek Weighs Limits on Open-Weight AI Releases",
         "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
-        "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-        "DeepSeek may keep its most powerful AI models closed-source for safety",
-        "Amazon unveils open-weight AI model, Nvidia to expand model lineup — CNBC",
-        "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers"
+        "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits"
+      ]
+    },
+    {
+      "id": "9c161bc0de250b44",
+      "title": "Watchlist: AI agents",
+      "count": 15,
+      "category": "Cybercrime, malware and model abuse",
+      "latest": "2026-12-06T21:10:09+00:00",
+      "first_seen": "2026-09-15T07:00:00+00:00",
+      "uk_count": 1,
+      "highest_score": 14,
+      "item_ids": [
+        "d15740c7fdcb2561",
+        "aed3d50e5d3fa957",
+        "782fcb1b6324bc55",
+        "095a84b93410855a",
+        "fa1e6122e559bf08",
+        "ab0905a81ffe8a93",
+        "7216980aaf02631d",
+        "74be29eb3387abd0",
+        "bbcc83ebc243559b",
+        "e37031899ff10205",
+        "7fc9e72e9f7e6bc9",
+        "9259cf87e7c93909",
+        "6f8408e1836ffb78",
+        "4a3b7eaf4c1c3ea5",
+        "7f9cb6ddb55f230e"
+      ],
+      "top_titles": [
+        "Ask HN: Any Prompt Injection?",
+        "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+        "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+        "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+        "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
+        "HPE Expands Self-Driving Networking with Agentic AI, Autonomous Operations & Edge Security Innovations"
       ]
     },
     {
       "id": "8b5dc9c80dead8a5",
       "title": "Watchlist: Deepfake tools",
-      "count": 14,
+      "count": 15,
       "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
       "latest": "2026-12-05T11:03:26+00:00",
       "first_seen": "2026-09-25T07:00:00+00:00",
@@ -443,9 +485,10 @@
         "a050adcaf3ec760c",
         "b885c47adfda8131",
         "311bd1fac23fd225",
-        "e01c2907fd4bf57d",
+        "4ce7f250d139ede0",
         "52dd2b88c9b4cbb9",
         "67618b69f74856ed",
+        "c09afbb844ca386e",
         "f1cd5e8b0afed505",
         "a8990a4796301d75",
         "a96284b6276a7072",
@@ -459,39 +502,7 @@
         "Voice cloning using artificial intelligence: how to spot fraud and protect our identity",
         "Amazon Polly launches voice cloning: A unique voice for your brand | Amazon Web Services",
         "Mainfreight warns public over AI deepfake scam videos impersonating founder",
-        "AI and fraud: Voice cloning, deepfakes, and digital impersonation"
-      ]
-    },
-    {
-      "id": "9c161bc0de250b44",
-      "title": "Watchlist: AI agents",
-      "count": 12,
-      "category": "AI agents and autonomous capability uplift",
-      "latest": "2026-12-04T17:06:14+05:30",
-      "first_seen": "2026-09-15T07:00:00+00:00",
-      "uk_count": 1,
-      "highest_score": 14,
-      "item_ids": [
-        "782fcb1b6324bc55",
-        "095a84b93410855a",
-        "47721669aeb24616",
-        "7216980aaf02631d",
-        "74be29eb3387abd0",
-        "bbcc83ebc243559b",
-        "e37031899ff10205",
-        "7fc9e72e9f7e6bc9",
-        "9259cf87e7c93909",
-        "6f8408e1836ffb78",
-        "4a3b7eaf4c1c3ea5",
-        "7f9cb6ddb55f230e"
-      ],
-      "top_titles": [
-        "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-        "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-        "Why Agentic AI Needs Network Security Intelligence, Not Just Network Access",
-        "Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions",
-        "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-        "Familiar weaknesses, exploited faster: defending against agentic cyber attacks"
+        "AI Scam Examples: Voice Cloning, Deepfakes, & Impersonation"
       ]
     },
     {
@@ -510,6 +521,24 @@
       "top_titles": [
         "Critical JetBrains TeamCity flaw exploited to hijack build agents",
         "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
+      ]
+    },
+    {
+      "id": "018da3b98d84fbc4",
+      "title": "Watchlist: Grok",
+      "count": 2,
+      "category": "Cybercrime, malware and model abuse",
+      "latest": "2026-11-27T19:42:25+00:00",
+      "first_seen": "2026-11-19T08:00:00+00:00",
+      "uk_count": 0,
+      "highest_score": 9,
+      "item_ids": [
+        "ad4593ce4c48b8ac",
+        "3569488c79bc0c52"
+      ],
+      "top_titles": [
+        "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+        "GAO Bypassed AI Chatbot Safeguards on ChatGPT, Claude, Gemini, Grok; Attack Plans in Under 12 Hours"
       ]
     },
     {
@@ -753,6 +782,22 @@
       ]
     },
     {
+      "id": "9e367d4b334662c3",
+      "title": "RA09 – AI-enabled fraud, financial crime and exploitation: europe identity fraud",
+      "count": 1,
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "latest": "2026-12-03T05:15:01+00:00",
+      "first_seen": "2026-12-03T05:15:01+00:00",
+      "uk_count": 0,
+      "highest_score": 11,
+      "item_ids": [
+        "dec495c7c15329a2"
+      ],
+      "top_titles": [
+        "Europe cuts identity fraud, but AI fuels more sophisticated attacks"
+      ]
+    },
+    {
       "id": "3a6d1bc3bf83033e",
       "title": "Use of AI to tackle crime and public safety: warns hackers using",
       "count": 1,
@@ -798,22 +843,6 @@
       ],
       "top_titles": [
         "Mixpanel discloses new security breach impacting customers"
-      ]
-    },
-    {
-      "id": "a9fd76cf283b2d84",
-      "title": "RA09 – AI-enabled fraud, financial crime and exploitation: faces massive facebook",
-      "count": 1,
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "latest": "2026-12-04T04:44:22-05:00",
-      "first_seen": "2026-12-04T04:44:22-05:00",
-      "uk_count": 0,
-      "highest_score": 10,
-      "item_ids": [
-        "8ef56f839857edb6"
-      ],
-      "top_titles": [
-        "Meta faces massive EU fine over Facebook, Instagram scam ads"
       ]
     },
     {
@@ -977,22 +1006,6 @@
       ]
     },
     {
-      "id": "018da3b98d84fbc4",
-      "title": "Watchlist: Grok",
-      "count": 1,
-      "category": "Open-source and open-weight model risk",
-      "latest": "2026-11-19T08:00:00+00:00",
-      "first_seen": "2026-11-19T08:00:00+00:00",
-      "uk_count": 0,
-      "highest_score": 9,
-      "item_ids": [
-        "3569488c79bc0c52"
-      ],
-      "top_titles": [
-        "GAO Bypassed AI Chatbot Safeguards on ChatGPT, Claude, Gemini, Grok; Attack Plans in Under 12 Hours"
-      ]
-    },
-    {
       "id": "cbba896ce614a212",
       "title": "RA13 – Terrorism, extremism and radicalisation: ai-enhanced terrorism already",
       "count": 1,
@@ -1118,6 +1131,22 @@
       ],
       "top_titles": [
         "What they are saying: National leaders and lawmakers celebrate Governor Newsom’s signature on landmark child safety chatbot and social media laws"
+      ]
+    },
+    {
+      "id": "fab957e84d55eded",
+      "title": "RA11 – Image-based abuse, VAWG and interpersonal harms: liberty mutual investigates",
+      "count": 1,
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "latest": "2026-12-06T16:01:30-05:00",
+      "first_seen": "2026-12-06T16:01:30-05:00",
+      "uk_count": 0,
+      "highest_score": 8,
+      "item_ids": [
+        "accbffa9c7a9af5a"
+      ],
+      "top_titles": [
+        "Liberty Mutual investigates data breach after hackers email customers"
       ]
     }
   ],
@@ -1403,6 +1432,47 @@
       "watchlist_hits": [],
       "semantic_category": "RA11 – Child safeguarding and online protection risks",
       "semantic_score": 0.2152,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "domain": "bleepingcomputer.com",
+      "source": "BleepingComputer",
+      "source_type": "cyber_news",
+      "publishedAt": "2026-12-06T16:27:55-05:00",
+      "id": "207c1d1a5110938d",
+      "category": "Cybercrime, malware and model abuse",
+      "risk_area": "Cross-cutting / cyber",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 12,
+      "why": [
+        "AI-related",
+        "exploit",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "cyber policy",
+        "testing and safeguards",
+        "standards",
+        "operational readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "BleepingComputer",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
+      "semantic_score": 0.1772,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -1787,6 +1857,47 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
+      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+      "summary": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: AI agents and autonomous capability uplift",
+      "source_type": "google_news",
+      "publishedAt": "2026-12-06T17:00:00+00:00",
+      "id": "aed3d50e5d3fa957",
+      "category": "AI agents and autonomous capability uplift",
+      "risk_area": "Cross-cutting / future capability",
+      "category_family": "Capability watch",
+      "relevance_score": 11,
+      "why": [
+        "AI-related",
+        "safety",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "future capability",
+        "testing",
+        "standards",
+        "operational readiness",
+        "industry engagement"
+      ],
+      "discoveredVia": "Google News category: AI agents and autonomous capability uplift",
+      "watchlist_hits": [
+        {
+          "name": "AI agents",
+          "type": "capability",
+          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
+          "owner_hint": "AIHM research/testing"
+        }
+      ],
+      "semantic_category": "AI agents and autonomous capability uplift",
+      "semantic_score": 0.2705,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
       "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
       "summary": "Alibaba Releases Its First Open-Weight Qwen4 Model The Defiant",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUl6YWJmMlJ4LS1NbVB2Q0EtWWZXYTMwOFF1OFlSUnVmNHVEMTB4YmpGYzhjQ0pleEVrVWxOVGZPQWpQbG5pWUQzTFdlRndzNXpQMXVITFdZUTNUQkNwbk1KUXE5TXA2MXI3U0M5ZW5mb3BWeFVUTWRGRWVMU1FKLURCSTg1WXpGR1lhRw?oc=5",
@@ -1825,6 +1936,47 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.2254,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "DeepSeek Weighs Limits on Open-Weight AI Releases",
+      "summary": "DeepSeek Weighs Limits on Open-Weight AI Releases BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjdsNFFuYWNqUnFfUFdKNGJTM2FMOExNVURPTDFMQ0dDRDFnb3ItZmI1aTZiVmpoSTVwVFQ4Sk9GZ2VXVXpOeVZnSnpkMVF3NjYtZnl5T0xhemh6YlF0bS1lX0ZDREtEYWphcklYOEM3ZW9wOVlHaFpCek1wVmIyOVNQc1VUcEJmMlBUU2JZaWdMblVV?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Open-source / open-weight models",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-04T22:31:15+00:00",
+      "id": "90ea5dfb58d32b48",
+      "category": "Open-source and open-weight model risk",
+      "risk_area": "Cross-cutting / open-source and supply chain",
+      "category_family": "Capability watch",
+      "relevance_score": 11,
+      "why": [
+        "AI-related",
+        "open-weight",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "open-source policy",
+        "supply-chain control",
+        "testing and safeguards",
+        "industry engagement",
+        "international alignment"
+      ],
+      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "AI agents and autonomous capability uplift",
+      "semantic_score": 0.1719,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -1978,50 +2130,37 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "Amazon Releases Ergo, Its First Open-Weight AI Model Built for Long-Horizon Agentic Tasks",
-      "summary": "Amazon Releases Ergo, Its First Open-Weight AI Model Built for Long-Horizon Agentic Tasks AI Insider",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjYzLUxnbDZaaUYwQ3pPSjF6ZmpPS0RkUHgzUlVRZlA0SHBOQ0lTa2lPRUVKMFRvZXY3dnN6bHR6eUVwSTNOMkluVTJwTTRaQ3RSaFRJMGJlZXo4NU92c2FCRGdYRUhtdVc1MmpQV2k2SWhWWUh3cTVjZklaY0pvMlNrVHc3eFR4ZHJ5UHFQcFlPUkptVDJubGtIU20ycVhKUnJxV1JEYlZkdEwzN2tTcnRuRXlXZWJYdHhNajA2aGlGUlVR?oc=5",
+      "title": "Europe cuts identity fraud, but AI fuels more sophisticated attacks",
+      "summary": "Europe cuts identity fraud, but AI fuels more sophisticated attacks Escudo Digital",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXUxd2NQbGlEVVJsNGV4OWF0YVBKMTlNVk1OblpzMjFnSzUwb3VkRmpBZTA5TnRiTkZJdmJLcndDMFQ0aG1hWU1VU0NxbkpNNmd3UmZFTHZiSE5Sazd4Zll4OEd4Mk9kTjUxYW9pVWFaYWFvbHROUXVqUE01ZFJnZG01eVB5SHR1RXFXZE0zZlc1RXBtcWlZZXhwSkMteEJYY2pTNjZHWXZCZDRLTWdiYkpKdWR3dW1zSFE?oc=5",
       "domain": "news.google.com",
-      "source": "Google News watchlist: Open-source / open-weight models",
+      "source": "Google News watchlist: Deepfake tools",
       "source_type": "watchlist_news",
-      "publishedAt": "2026-12-03T09:35:01+00:00",
-      "id": "087914275598dced",
-      "category": "Open-source and open-weight model risk",
-      "risk_area": "Cross-cutting / open-source and supply chain",
-      "category_family": "Capability watch",
+      "publishedAt": "2026-12-03T05:15:01+00:00",
+      "id": "dec495c7c15329a2",
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "risk_area": "RA09",
+      "category_family": "AI misuse / harms",
       "relevance_score": 11,
       "why": [
         "AI-related",
-        "open-weight",
+        "fraud",
         "higher-trust source"
       ],
       "uk_relevant": false,
       "priority": "Medium",
       "sensitive": false,
       "policy_implications": [
-        "open-source policy",
-        "supply-chain control",
-        "testing and safeguards",
+        "fraud prevention",
+        "public resilience",
         "industry engagement",
-        "international alignment"
+        "law enforcement readiness",
+        "regulatory response"
       ],
-      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
-      "watchlist_hits": [
-        {
-          "name": "Open-source / open-weight models",
-          "type": "theme",
-          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
-          "owner_hint": "AIHM research/testing / open-source workstream"
-        },
-        {
-          "name": "AI agents",
-          "type": "capability",
-          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
-          "owner_hint": "AIHM research/testing"
-        }
-      ],
-      "semantic_category": "RA11 – Child safeguarding and online protection risks",
-      "semantic_score": 0.1974,
+      "discoveredVia": "Google News watchlist: Deepfake tools",
+      "watchlist_hits": [],
+      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "semantic_score": 0.2078,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2098,6 +2237,47 @@
       "watchlist_hits": [],
       "semantic_category": "AI agents and autonomous capability uplift",
       "semantic_score": 0.3266,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
+      "summary": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI RamaOnHealthcare",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHVFc1VqeExEaXR0dmVOZF9Gc2lZSldqXzZtdGEwUk9QMG5PVm83UWVpRmhNMFFfRThldnNSaEg1WHEtY1NXczN6U0N4Rms3NlBYd2YxQU1Ydi1VOTFKRW44aGlZdEgyUjJGdV9mVXdIdGF3UVJ5Zk5fMnhPaVQ4NzFoN1ZGM0xaQVMzNm41Q25zaGJlTXBTOVYyZ3ZhWlNNZmNGWmNZLTE?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Open-source / open-weight models",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-05T22:43:42+00:00",
+      "id": "d317eba432a905d0",
+      "category": "Open-source and open-weight model risk",
+      "risk_area": "Cross-cutting / open-source and supply chain",
+      "category_family": "Capability watch",
+      "relevance_score": 10,
+      "why": [
+        "AI-related",
+        "open-weight",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "open-source policy",
+        "supply-chain control",
+        "testing and safeguards",
+        "industry engagement",
+        "international alignment"
+      ],
+      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "Open-source and open-weight model risk",
+      "semantic_score": 0.322,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2340,37 +2520,44 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "domain": "bleepingcomputer.com",
-      "source": "BleepingComputer",
-      "source_type": "cyber_news",
-      "publishedAt": "2026-12-04T04:44:22-05:00",
-      "id": "8ef56f839857edb6",
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "risk_area": "RA09",
-      "category_family": "AI misuse / harms",
+      "title": "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
+      "summary": "HPE accelerates secure, self-driving networking with new agentic AI and security innovations iTWire",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjNVMWlOOURJdm1yN1R0QUJXS0g4V0FfdTlybmE2TkhQdy1IUmxTVy1lbjVSY2ZMTndNaExjaVNyeXpXVmVBWTBGdGtyMnFJR1RBclpyYXcweENNVHNPRS1FUjNjOHlVV3pXNWdoNGRMczQ2X1pDcndoVW51bGQ0ekNMZTc3QUlkUW1hOGVXWF9rNnNxcmMyRFNsSk9GZ3RtV2ZHOTc0X2Nkbm9ERmlNMW1wa1RXaDh2Qm9fMW1TbDdYTUNCTk95RmpPdDFBcWpaT0toZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: AI agents",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-04T04:52:56+00:00",
+      "id": "fa1e6122e559bf08",
+      "category": "AI agents and autonomous capability uplift",
+      "risk_area": "Cross-cutting / future capability",
+      "category_family": "Capability watch",
       "relevance_score": 10,
       "why": [
         "AI-related",
-        "scam",
+        "security",
         "higher-trust source"
       ],
       "uk_relevant": false,
       "priority": "Medium",
       "sensitive": false,
       "policy_implications": [
-        "fraud prevention",
-        "public resilience",
-        "industry engagement",
-        "law enforcement readiness",
-        "regulatory response"
+        "future capability",
+        "testing",
+        "standards",
+        "operational readiness",
+        "industry engagement"
       ],
-      "discoveredVia": "BleepingComputer",
-      "watchlist_hits": [],
-      "semantic_category": "Open-source and open-weight model risk",
-      "semantic_score": 0.231,
+      "discoveredVia": "Google News watchlist: AI agents",
+      "watchlist_hits": [
+        {
+          "name": "AI agents",
+          "type": "capability",
+          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
+          "owner_hint": "AIHM research/testing"
+        }
+      ],
+      "semantic_category": "RA14 – Illegal item creation, acquisition and criminal capability uplift",
+      "semantic_score": 0.1798,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2412,6 +2599,47 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.276,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "HPE Expands Self-Driving Networking with Agentic AI, Autonomous Operations & Edge Security Innovations",
+      "summary": "HPE Expands Self-Driving Networking with Agentic AI, Autonomous Operations & Edge Security Innovations The Fast Mode",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV19MaFFJMVdjVzJEQ3NEc09iSkFqdzFJUEI5V1hCSUlJTmZQVmcyTFFPM2h3VWtXZDdkZFpBTFhOU0x0Nl90X2VUQW1aQlpTd2hhU3FfN013XzNfWmx1c2xyc2NkTVZWREl1RUNTaWd2VHU0dWRpWVdEYjMzY3oxcmpRajhGRlB1WWhfVkxvZU5GN1BkWlVZMFpEWkxGY0lWWWZNZmdTTzJMQ0ZNdU00a3RlUXlWRTBsTURwVWh3M01PWVpsMHhjRTJvdFRsSENob3ktSFZpMHd1OTVSaUk0Ymt0YkpsNDQtdEE?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: AI agents",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-03T23:01:21+00:00",
+      "id": "ab0905a81ffe8a93",
+      "category": "AI agents and autonomous capability uplift",
+      "risk_area": "Cross-cutting / future capability",
+      "category_family": "Capability watch",
+      "relevance_score": 10,
+      "why": [
+        "AI-related",
+        "security",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "future capability",
+        "testing",
+        "standards",
+        "operational readiness",
+        "industry engagement"
+      ],
+      "discoveredVia": "Google News watchlist: AI agents",
+      "watchlist_hits": [
+        {
+          "name": "AI agents",
+          "type": "capability",
+          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
+          "owner_hint": "AIHM research/testing"
+        }
+      ],
+      "semantic_category": "AI agents and autonomous capability uplift",
+      "semantic_score": 0.1915,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2531,14 +2759,14 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+      "title": "China's DeepSeek Sets Limits On Open-Source Models As Global AI Safety Fears Mount",
+      "summary": "China's DeepSeek Sets Limits On Open-Source Models As Global AI Safety Fears Mount NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnJKd3owTnlUZ1JuZjFUOU9uc0h0XzJUV2NmV25ZUHY4bEFjelBxOUhWOExqYXVxY2pwZ1pZYTU2Y1d4RFZDN2tkNTBBS0dha0VGdU5iVlMzZGtoOGtfUnB0ZGhkd183NFBLSWdPZXpqWFVWeF82NXRkV2lPS1FUbURxWURkWDNBQnVFSy1vYzd6WUp2VTBVa05mZ2NqMlVSaGNxX25yMk80T2lQNnRvVl9ZUEhaaTFGUUJKaXdQVkdwQWFoajBTaWxmMl84dktx0gHYAUFVX3lxTE5wblFmdThqdEk5RjhQSFcwYk9kbFRfOThqTno4dzIzdzRBMk9ldDJhRTR1QU55NmltQVROR2oxNlhnWDAtSEF2ZzY4VGFleWJCYTBEWHdzN1YtWHBLWktMbDBlcVU2LVNySFZ1YVFRWktqZXpleXJtcmdTOVI1dzZrVHRqSFNIcVk4d0Vza0UyclJjVVc1NGZOWU5ETUZaNmFhczVkcUtPNm5NZklpbHh4eldRaWF2Yi1xUTB6N2RUZGpVcnhfYmQ0OGFybnAyOEdheGctaHk0Vw?oc=5",
       "domain": "news.google.com",
       "source": "Google News watchlist: Open-source / open-weight models",
       "source_type": "watchlist_news",
-      "publishedAt": "2026-12-03T15:24:11+00:00",
-      "id": "d81c852be72707db",
+      "publishedAt": "2026-12-03T15:23:11+00:00",
+      "id": "8cfd60ad3573c694",
       "category": "Open-source and open-weight model risk",
       "risk_area": "Cross-cutting / open-source and supply chain",
       "category_family": "Capability watch",
@@ -2648,47 +2876,6 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "Why Agentic AI Needs Network Security Intelligence, Not Just Network Access",
-      "summary": "Why Agentic AI Needs Network Security Intelligence, Not Just Network Access Cybersecurity Insiders",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNU9vdUppNXVEUTk5b3gwTldueUwwdFktclBadDJrU3NwTFU5Y3UwVkZJdkYzMGJZLUxhbHRYak5takhFbkN5bmJHZHhJYV9zN3lHLW5HTTIydk9mUzFVcnVUVnhFY09DT01aaU5fUUJ0XzN0TXVHVURQYnRfTGRRTDYzTTBja0x0R3Z5Q1NDSVRzX2p0emxpZ1FuV0JfRlNzT1R0dzkyQTZER3ZYbDM2WllCUWQ?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: AI agents",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-03T09:06:35+00:00",
-      "id": "47721669aeb24616",
-      "category": "AI agents and autonomous capability uplift",
-      "risk_area": "Cross-cutting / future capability",
-      "category_family": "Capability watch",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "security",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "future capability",
-        "testing",
-        "standards",
-        "operational readiness",
-        "industry engagement"
-      ],
-      "discoveredVia": "Google News watchlist: AI agents",
-      "watchlist_hits": [
-        {
-          "name": "AI agents",
-          "type": "capability",
-          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
-          "owner_hint": "AIHM research/testing"
-        }
-      ],
-      "semantic_category": "Open-source and open-weight model risk",
-      "semantic_score": 0.1309,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "AWS unveils open-weight AI model Ergo",
       "summary": "AWS unveils open-weight AI model Ergo ITWeb",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWlCQ2I3d05QV0JLM0NoMVNHdnVIVUlIcmtubHpjZVRUMEhWLUhRTWEybjg3Y1d0eWE1UWJfaHdVbjFtWjgwYlN4Q2dzcXBBNlBjTmRwODVxS3YtS0pWQUh2SVNwamVXeldVbS02UDF0VzdIelAtNjNsQzYyNkxNUFdVeXBxMEpzOFpTUFF1MA?oc=5",
@@ -2727,47 +2914,6 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.2694,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
-      "title": "AWS launches Amazon Ergo open-weight reasoning model",
-      "summary": "AWS launches Amazon Ergo open-weight reasoning model IT Brief Australia",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXRSTmNNTjE4OVN0TjRqZ0U4cnhRVkpsZ1JLMVFpYklvSF9KdGVnLXgxWFdIUHFTbVAwWVE0RkxjczBtUDcxRjlFT0pkcnU5aWNTaGtPZnpwNXdKdXF1RmdLLVk4S05kN2dnNGcyS3hjY3BCZ1lKR3lValRoYjNkWjFjcjU0WWND?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: Open-source / open-weight models",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-03T04:19:00+00:00",
-      "id": "f16ca61e06dc0c35",
-      "category": "Open-source and open-weight model risk",
-      "risk_area": "Cross-cutting / open-source and supply chain",
-      "category_family": "Capability watch",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "open-weight",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "open-source policy",
-        "supply-chain control",
-        "testing and safeguards",
-        "industry engagement",
-        "international alignment"
-      ],
-      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
-      "watchlist_hits": [
-        {
-          "name": "Open-source / open-weight models",
-          "type": "theme",
-          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
-          "owner_hint": "AIHM research/testing / open-source workstream"
-        }
-      ],
-      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "semantic_score": 0.2631,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -3493,6 +3639,46 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
+      "title": "Ask HN: Any Prompt Injection?",
+      "summary": "As we step into the era of AI agents, it seems like prompt injection should have become a main concern. But I feel like for the last half of the year I've noticed fewer headlines about prompt injection and much more about LLM curated cyber attacks and agent breaches. Why is there no widespread discourse on prompt injection? What are your thoughts? Comments URL: https://news.ycombinator.com/item?id=50787779 Points: 3 # Comments: 2",
+      "url": "https://news.ycombinator.com/item?id=50787779",
+      "domain": "news.ycombinator.com",
+      "source": "Hacker News: AI agents / prompt injection",
+      "source_type": "early_signal",
+      "publishedAt": "2026-12-06T21:10:09+00:00",
+      "id": "d15740c7fdcb2561",
+      "category": "Cybercrime, malware and model abuse",
+      "risk_area": "Cross-cutting / cyber",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "prompt injection"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "cyber policy",
+        "testing and safeguards",
+        "standards",
+        "operational readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Hacker News: AI agents / prompt injection",
+      "watchlist_hits": [
+        {
+          "name": "AI agents",
+          "type": "capability",
+          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
+          "owner_hint": "AIHM research/testing"
+        }
+      ],
+      "semantic_category": "Cybercrime, malware and model abuse",
+      "semantic_score": 0.3065,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
@@ -3909,21 +4095,21 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "AI and fraud: Voice cloning, deepfakes, and digital impersonation",
-      "summary": "AI and fraud: Voice cloning, deepfakes, and digital impersonation Britannica",
+      "title": "AI Scam Examples: Voice Cloning, Deepfakes, & Impersonation",
+      "summary": "AI Scam Examples: Voice Cloning, Deepfakes, & Impersonation Britannica",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41emhvV2ZSektEWG42Znh2ZkQ2dEwzME5Jak1rNmQ0MjR3aE9GNlhDWE9odldza3JPcmgyX1ozSHhjMDNkaTVIMXVvdGRkeE5wLUJoNzY0ZEZQRExqQTl5YjNWZksyMlk?oc=5",
       "domain": "news.google.com",
       "source": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
       "source_type": "google_news",
       "publishedAt": "2026-11-06T08:00:00+00:00",
-      "id": "e01c2907fd4bf57d",
+      "id": "4ce7f250d139ede0",
       "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
       "risk_area": "RA09",
       "category_family": "AI misuse / harms",
       "relevance_score": 9,
       "why": [
         "AI-related",
-        "fraud",
+        "scam",
         "impersonation",
         "voice cloning",
         "higher-trust source"
@@ -3947,8 +4133,8 @@
           "owner_hint": "deepfake strategy / VAWG / fraud / CT"
         }
       ],
-      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "semantic_score": 0.5002,
+      "semantic_category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "semantic_score": 0.2412,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -4072,6 +4258,47 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.2951,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "How AI Voice Cloning Is Bringing Unreleased Songs Back to Life",
+      "summary": "How AI Voice Cloning Is Bringing Unreleased Songs Back to Life That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzkwRnN1VUEyV1U0cEdOZ3NKUmlhUjVaOERvVngwQnJfQ09iUFkzTmRHVi1tYzhsZ2xfbmIwTFY3NHBPTm5HblJtTU5fUV9DMElqWVhFZEJNdlk5S2VmNHhHUkU1ZmMtbHBvdUMwYjlxc0duTE9ENWx4WlBneEdqczhBdUI3ejdrejNDVTcyWjRjeW80UlB0YzN5QTVmLXg5UVZxRURHaw?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Deepfake tools",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-10-31T07:00:00+00:00",
+      "id": "c09afbb844ca386e",
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "risk_area": "RA09",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "voice cloning",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "fraud prevention",
+        "public resilience",
+        "industry engagement",
+        "law enforcement readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Google News watchlist: Deepfake tools",
+      "watchlist_hits": [
+        {
+          "name": "Deepfake tools",
+          "type": "tool/theme",
+          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
+          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
+        }
+      ],
+      "semantic_category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "semantic_score": 0.2548,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -4485,12 +4712,12 @@
     {
       "title": "Nvidia-backed US start-up unveils AI model to challenge China’s open-weight lead",
       "summary": "Nvidia-backed US start-up unveils AI model to challenge China’s open-weight lead South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLVlvMmt4YWMxb2YzZmxiSWVDNjRlUnNZZDBObElXekNEZXlGek1fTVZET1lOcFgyaXdCbW5ScFpEel9IdTZFbVpGOEM2OVdmQ1d4VFEybDhNOXFYNklvRFVTM2lvZll1S1oxOHhhcVFVSUlGSU9yYndlb1NfbGs0M0ZIRlctR0JfUXR2QmJWMFV0ZGFjcTNtWlB1aTF6VE9sbjBEZUx6NUQyUFdtSDY5X25mOUI5REV4eGdnRV80LTU0dzNaSVRHaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLVlvMmt4YWMxb2YzZmxiSWVDNjRlUnNZZDBObElXekNEZXlGek1fTVZET1lOcFgyaXdCbW5ScFpEel9IdTZFbVpGOEM2OVdmQ1d4VFEybDhNOXFYNklvRFVTM2lvZll1S1oxOHhhcVFVSUlGSU9yYndlb1NfbGs0M0ZIRlctR0JfUXR2QmJWMFV0ZGFjcTNtWlB1aTF6VE9sbjBEZUx6NUQyUFdtSDY5X25mOUI5REV4eGdnRV80LTU0dzNaSVRHa9IByAFBVV95cUxOMWhmTjFhWGdWa1p5OTZfbnZ0UEhoS1d0eGY2UkZMdUJ0S3dpQTVGb0tZclczX2g4ZWR2aDZhUjlUOGtwYzhGYjhVQjN3OUxXLUxubm1Rc3A1S0o5X0gwSjgwQnRBb2ZQbklhQThKSVV0MVU1NFNfemltSVB5bnpjU3FMNWNMTVp0SUZka1o2TDFGYVRHdk1DaVFCZTVkc01vZDgtSGh5NnRlX2g1YVp3VlhwaUU5N2dsZEQ5bDg1Z2FTZnBWTFFTZQ?oc=5",
       "domain": "news.google.com",
       "source": "Google News watchlist: Open-source / open-weight models",
       "source_type": "watchlist_news",
       "publishedAt": "2026-10-06T07:00:00+00:00",
-      "id": "11462819dd2b2931",
+      "id": "b448a0c58831a0be",
       "category": "Open-source and open-weight model risk",
       "risk_area": "Cross-cutting / open-source and supply chain",
       "category_family": "Capability watch",
@@ -4671,6 +4898,47 @@
       "watchlist_hits": [],
       "semantic_category": "AI agents and autonomous capability uplift",
       "semantic_score": 0.2926,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "As AI risks grow, China mulls how to make open-weight models less dangerous",
+      "summary": "As AI risks grow, China mulls how to make open-weight models less dangerous South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnNfUzFTN0o0VjVNU0J1QWVIU3pSZDRLVFJyVkFxQXFLZm1kVjJrUjJkYlhlSk01TmtsX1JMaHJyUXh0dnZIVmdvWEhmN2NrOHp0SEw2ZzhieWwwSUoxMVhEYjBSbnVscV9zYzB3TDFGeTYtVk1WSTNralEzTTlWTE56aW01b3lKUjNyc2QyUGpVTHZGRTZ5c292WUNlaUtGbG9ja3J0c3E2UXJCbkJHZTBFcnVoYnprYmRkeERNUVpLQdIBwgFBVV95cUxPSFBzWm5FSDNCVHJ1NFNVeFRoODJRWU16X3pFenVzdzdYdGsxVGwwTzU0SXJRdXRNYkJCNU9KV09kbVlfOGZkbUZZSndQSDdldWgtMWprZFhPQUxta2diY0pVajJqeTlQRVBMNVFRTTRSSUczSmdwbkRyMGEzOWlsSUJ1TW93aWhWbl9yZldMQWpSemMwU0JKeUQ0bEE0OUI3eG43UVlwd3VKQ2Q3OElMZU80NkZSc3A2emczZDZHQTZ1UQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Open-source / open-weight models",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-09-28T07:00:00+00:00",
+      "id": "690c97fdbc611026",
+      "category": "Open-source and open-weight model risk",
+      "risk_area": "Cross-cutting / open-source and supply chain",
+      "category_family": "Capability watch",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "open-weight",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "open-source policy",
+        "supply-chain control",
+        "testing and safeguards",
+        "industry engagement",
+        "international alignment"
+      ],
+      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "Open-source and open-weight model risk",
+      "semantic_score": 0.2681,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -4905,6 +5173,47 @@
       "watchlist_hits": [],
       "semantic_category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
       "semantic_score": 0.0828,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "Aikido Altar: open-weight AI for sovereign security",
+      "summary": "Aikido Altar: open-weight AI for sovereign security Aikido Security",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBT2thNDFaSmFGTjdLMjhXOGJJTkhxTVR0UXRpc2JrZE1oSGxmcVhDczdYTG5Vc2hEQUxSQzRrZWlsdDFCOFFFWmZCNnNhSDNVWjNZWmVTT1MyNUtmeE53YW1HbDVGVUQ4aEVDbWprQnFSMHExUTlZTzlwVHk2UWc?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Open-source / open-weight models",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-09-21T07:00:00+00:00",
+      "id": "d0a68b92ffd8aae8",
+      "category": "Open-source and open-weight model risk",
+      "risk_area": "Cross-cutting / open-source and supply chain",
+      "category_family": "Capability watch",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "open-weight",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "open-source policy",
+        "supply-chain control",
+        "testing and safeguards",
+        "industry engagement",
+        "international alignment"
+      ],
+      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "RA14 – Illegal item creation, acquisition and criminal capability uplift",
+      "semantic_score": 0.1628,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -5350,6 +5659,39 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "domain": "bleepingcomputer.com",
+      "source": "BleepingComputer",
+      "source_type": "cyber_news",
+      "publishedAt": "2026-12-06T16:01:30-05:00",
+      "id": "accbffa9c7a9af5a",
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "risk_area": "RA11",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 8,
+      "why": [
+        "Image-based abuse / interpersonal harm signal",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": true,
+      "policy_implications": [
+        "VAWG policy",
+        "victim support",
+        "online safety",
+        "platform safety",
+        "law enforcement readiness"
+      ],
+      "discoveredVia": "BleepingComputer",
+      "watchlist_hits": [],
+      "semantic_category": "Open-source and open-weight model risk",
+      "semantic_score": 0.2453,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
       "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
       "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
@@ -5429,6 +5771,46 @@
       ],
       "semantic_category": "RA11 – Child safeguarding and online protection risks",
       "semantic_score": 0.2148,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "summary": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL: https://news.ycombinator.com/item?id=50670855 Points: 466 # Comments: 370",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "domain": "oag.state.va.us",
+      "source": "Hacker News: Grok / xAI",
+      "source_type": "early_signal",
+      "publishedAt": "2026-11-27T19:42:25+00:00",
+      "id": "ad4593ce4c48b8ac",
+      "category": "Cybercrime, malware and model abuse",
+      "risk_area": "Cross-cutting / cyber",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 6,
+      "why": [
+        "AI-related",
+        "exploit"
+      ],
+      "uk_relevant": false,
+      "priority": "Watch",
+      "sensitive": false,
+      "policy_implications": [
+        "cyber policy",
+        "testing and safeguards",
+        "standards",
+        "operational readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Hacker News: Grok / xAI",
+      "watchlist_hits": [
+        {
+          "name": "Grok",
+          "type": "tool/model",
+          "reason": "Track public reporting and evidence relating to Grok capability, safeguards, misuse and policy relevance.",
+          "owner_hint": "AIHM / online harms / DSIT engagement"
+        }
+      ],
+      "semantic_category": "RA11 – Child safeguarding and online protection risks",
+      "semantic_score": 0.2121,
       "semantic_mode": "local_hash_similarity"
     }
   ]
