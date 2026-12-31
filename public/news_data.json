@@ -1,49 +1,51 @@
 {
   "meta": {
     "ok": true,
-    "generatedAt": "2026-12-31T06:10:14+00:00",
+    "generatedAt": "2026-12-31T16:21:31+00:00",
     "mode": "broad-live-monitoring-v1",
-    "total": 111,
+    "total": 112,
     "categoryCount": 10,
     "sourceCount": 23,
     "scanWindow": "90d",
     "minScore": 5,
     "maxTotal": 900,
     "byCategory": {
-      "RA13 – Terrorism, extremism and radicalisation": 8,
-      "Cybercrime, malware and model abuse": 37,
+      "RA13 – Terrorism, extremism and radicalisation": 7,
+      "Cybercrime, malware and model abuse": 36,
       "RA09 – AI-enabled fraud, financial crime and exploitation": 21,
-      "Open-source and open-weight model risk": 34,
-      "Realistic fakes, evidence, identity and public trust": 1,
-      "AI agents and autonomous capability uplift": 8,
+      "Open-source and open-weight model risk": 33,
+      "Realistic fakes, evidence, identity and public trust": 2,
+      "AI agents and autonomous capability uplift": 7,
       "RA11 – Child safeguarding and online protection risks": 1,
-      "Use of AI to tackle crime and public safety": 1
+      "RA11 – Image-based abuse, VAWG and interpersonal harms": 3,
+      "Use of AI to tackle crime and public safety": 2
     },
     "byPriority": {
       "High": 8,
-      "Medium": 103
+      "Medium": 103,
+      "Watch": 1
     },
     "rejectCounts": {
-      "no_ai_signal": 25,
-      "outside_window": 722,
+      "outside_window": 728,
+      "no_ai_signal": 27,
       "no_harm_signal": 62,
       "duplicate": 3,
-      "no_matching_category": 311
+      "no_matching_category": 314
     },
     "errors": {},
     "semanticMode": "local_hash_similarity"
   },
   "briefing": {
-    "generatedAt": "2026-12-31T06:10:14+00:00",
-    "headline": "111 items retained; 8 high priority; 8 UK-relevant.",
+    "generatedAt": "2026-12-31T16:21:31+00:00",
+    "headline": "112 items retained; 8 high priority; 8 UK-relevant.",
     "top_categories": [
       [
         "Cybercrime, malware and model abuse",
-        37
+        36
       ],
       [
         "Open-source and open-weight model risk",
-        34
+        33
       ],
       [
         "RA09 – AI-enabled fraud, financial crime and exploitation",
@@ -51,41 +53,41 @@
       ],
       [
         "RA13 – Terrorism, extremism and radicalisation",
-        8
+        7
       ],
       [
         "AI agents and autonomous capability uplift",
-        8
+        7
+      ],
+      [
+        "RA11 – Image-based abuse, VAWG and interpersonal harms",
+        3
       ],
       [
         "Realistic fakes, evidence, identity and public trust",
-        1
-      ],
-      [
-        "RA11 – Child safeguarding and online protection risks",
-        1
+        2
       ],
       [
         "Use of AI to tackle crime and public safety",
-        1
+        2
       ]
     ],
     "top_watchlist_hits": [
       [
         "Open-source / open-weight models",
-        37
+        36
       ],
       [
         "AI agents",
-        19
+        17
       ],
       [
         "Deepfake tools",
-        15
+        17
       ],
       [
         "Grok",
-        3
+        2
       ]
     ],
     "top_clusters": [
@@ -94,16 +96,16 @@
         "title": "Watchlist: Open-source / open-weight models",
         "count": 34,
         "category": "Open-source and open-weight model risk",
-        "latest": "2026-12-30T06:37:48+00:00",
-        "first_seen": "2026-10-06T07:00:00+00:00",
+        "latest": "2026-12-31T00:00:00+00:00",
+        "first_seen": "2026-10-13T07:00:00+00:00",
         "uk_count": 1,
         "highest_score": 12,
         "item_ids": [
+          "14ae5043def62b27",
           "4147b2ce86442264",
           "b33ffb23453b4bcd",
           "c198b5067ffeea45",
           "49df65c83c732d09",
-          "7686a0af6e63d801",
           "de8e1672474b319b",
           "6306fbee27dc2f4f",
           "2437780ad2a87aa1",
@@ -128,71 +130,38 @@
           "5e3e681161b72776",
           "a49c77743a9788ad",
           "038d75429ec54aa4",
-          "aae9459a51d6c712"
+          "f2e94ea60e4aa406"
         ],
         "top_titles": [
+          "California AB 853 Jan 1, 2027: Open AI Model Hosting Rule",
           "If Super Intelligence Outsmarts Its Makers, Model Weights Beyond Reading-Vatsal Soin's 0→1 Invention Keeps Human Rules Supreme",
           "Hackers exploit critical RCE flaw in ByteDance AI agent",
           "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
           "Can the US chip bill curb the global rise of China’s open-weight AI?",
-          "The Great AI Paradox: China Won the Open-Weight Race, Now Nobody Wants It Open",
           "Open-weight models replace cloud LLMs"
-        ]
-      },
-      {
-        "id": "9c161bc0de250b44",
-        "title": "Watchlist: AI agents",
-        "count": 15,
-        "category": "AI agents and autonomous capability uplift",
-        "latest": "2026-12-30T18:12:02+00:00",
-        "first_seen": "2026-10-07T07:00:00+00:00",
-        "uk_count": 1,
-        "highest_score": 13,
-        "item_ids": [
-          "fb6ef4db3ff86b5c",
-          "c6361b2a27ea2991",
-          "3bc543110f1bb518",
-          "e80b6c2e7d9e63b8",
-          "6e96fa680287e7db",
-          "bbcc83ebc243559b",
-          "e37031899ff10205",
-          "9259cf87e7c93909",
-          "6f8408e1836ffb78",
-          "69c572dad7a9d9de",
-          "f09abf4588b98289",
-          "28ebc680d5d3af23",
-          "91100f69b17b3b49",
-          "516a5b8eb0432a11",
-          "679f9ba7f8d9f905"
-        ],
-        "top_titles": [
-          "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise",
-          "Agentic AI’s cybersecurity wake-up call for government",
-          "Agentic AI and autonomous operations to reshape cybersecurity by 2027",
-          "ARTEX and the Rise of Agentic AI Exploitation Frameworks",
-          "AI agent safety startup White Circle closes $60M investment",
-          "Familiar weaknesses, exploited faster: defending against agentic cyber attacks"
         ]
       },
       {
         "id": "8b5dc9c80dead8a5",
         "title": "Watchlist: Deepfake tools",
-        "count": 14,
-        "category": "Realistic fakes, evidence, identity and public trust",
-        "latest": "2026-12-31T03:30:00+00:00",
+        "count": 16,
+        "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+        "latest": "2026-12-31T11:40:00+00:00",
         "first_seen": "2026-10-06T15:15:40+00:00",
         "uk_count": 0,
-        "highest_score": 10,
+        "highest_score": 11,
         "item_ids": [
+          "6e4caa5b691d94f9",
+          "da59fb375cd74264",
+          "958e224d409c7602",
           "3118f3e6863a8b02",
           "3f0bec2d38449ff3",
           "60e01246ef95a065",
-          "ef7beb33532119e0",
           "d8c10b76ae361f30",
           "a050adcaf3ec760c",
           "b885c47adfda8131",
-          "40e230d55cdc1e1f",
           "4ce7f250d139ede0",
+          "67618b69f74856ed",
           "f1cd5e8b0afed505",
           "a8990a4796301d75",
           "673d7403a54d3d04",
@@ -200,18 +169,51 @@
           "461c90e9e48d5817"
         ],
         "top_titles": [
+          "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud",
+          "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes",
+          "AI Voice Cloning: How to Spot Scams and Protect Yourself from Identity Theft (Part II)",
           "AI Q&A Part 2 | Artificial intelligence, security, misinformation and deepfakes",
           "NSC: Cybercrimes Act 2026 expands scope of offences to cover AI deepfakes, computer fraud",
-          "Fake employees, stolen AI credits and deepfake scams: How cybercrime could change in 2027",
-          "South Africa sees 165% surge in deepfake fraud as AI-powered scams spread",
-          "EFG Holding Partners With Raid AI To Combat Deepfake Fraud Across Its Operations",
-          "Voice cloning using artificial intelligence: how to spot fraud and protect our identity"
+          "Fake employees, stolen AI credits and deepfake scams: How cybercrime could change in 2027"
+        ]
+      },
+      {
+        "id": "9c161bc0de250b44",
+        "title": "Watchlist: AI agents",
+        "count": 13,
+        "category": "AI agents and autonomous capability uplift",
+        "latest": "2026-12-30T18:12:02+00:00",
+        "first_seen": "2026-10-07T07:00:00+00:00",
+        "uk_count": 1,
+        "highest_score": 13,
+        "item_ids": [
+          "fb6ef4db3ff86b5c",
+          "e80b6c2e7d9e63b8",
+          "6e96fa680287e7db",
+          "6513208962012269",
+          "bbcc83ebc243559b",
+          "e37031899ff10205",
+          "9259cf87e7c93909",
+          "6f8408e1836ffb78",
+          "69c572dad7a9d9de",
+          "f09abf4588b98289",
+          "91100f69b17b3b49",
+          "516a5b8eb0432a11",
+          "679f9ba7f8d9f905"
+        ],
+        "top_titles": [
+          "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise",
+          "ARTEX and the Rise of Agentic AI Exploitation Frameworks",
+          "AI agent safety startup White Circle closes $60M investment",
+          "CISA shares advice for repelling agentic AI-fueled cyberattacks",
+          "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+          "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches"
         ]
       },
       {
         "id": "018da3b98d84fbc4",
         "title": "Watchlist: Grok",
-        "count": 3,
+        "count": 2,
         "category": "Open-source and open-weight model risk",
         "latest": "2026-12-18T08:00:00+00:00",
         "first_seen": "2026-11-23T08:00:00+00:00",
@@ -219,12 +221,10 @@
         "highest_score": 10,
         "item_ids": [
           "2e02a44cbb2df3c2",
-          "40b4259998cf3d43",
           "09a7a8330ed944d6"
         ],
         "top_titles": [
           "SpaceX Faces Wrongful Death Lawsuit Over Alleged Harmful Advice From Grok AI",
-          "Amazon’s open-weights Ergo tops xAI’s Grok 4.7 on Artificial Analysis at a fifth of the cost per task",
           "Oregon sues Musk’s X, claiming Grok lacks safeguards for explicit deepfakes"
         ]
       },
@@ -277,19 +277,19 @@
         ]
       },
       {
-        "id": "5e6a22687dbf9663",
-        "title": "RA09 – AI-enabled fraud, financial crime and exploitation: widow loses tinder",
+        "id": "b8454f372602028d",
+        "title": "RA09 – AI-enabled fraud, financial crime and exploitation: australian grandfather loses",
         "count": 1,
         "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-        "latest": "2026-11-11T08:00:00+00:00",
-        "first_seen": "2026-11-11T08:00:00+00:00",
+        "latest": "2026-12-09T08:00:00+00:00",
+        "first_seen": "2026-12-09T08:00:00+00:00",
         "uk_count": 1,
         "highest_score": 12,
         "item_ids": [
-          "8ed6390379af749e"
+          "6fe6d85a784e41b0"
         ],
         "top_titles": [
-          "Widow Loses $700,000 to Tinder Romance Scam as Probe Exposes Dating App's AI Failures"
+          "Australian Grandfather Loses Nearly A$80,000 to Suspected AI Romance Scam but Still Believes She's Real"
         ]
       }
     ],
@@ -323,18 +323,18 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemNSYVZKSjY5N09seHJNdFNMN0hLSEJqMXZzWjMtNk1CTnV2R1hiWGplazlaMFozNDNFckVXLUVIbkQwT1JER3UzZWM3YUVxb1ZNMkdzZTRtT0RqQ1R3Y1pSSXFONDFYSEY4Q09sUk9KMDBqUnBkSUhaTk5tRGJObEZpWTVUeUZ4MzdIQ2tDMWEwenM1dGFNSWVHbFdiY0U?oc=5"
       },
       {
+        "title": "Australian Grandfather Loses Nearly A$80,000 to Suspected AI Romance Scam but Still Believes She's Real",
+        "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+        "priority": "High",
+        "score": 12,
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDU4R25xcW1iZUVwaTZjNzhkRlVOX2g0dDhOaW1FXzFtMDBxTzBUdGxMODRkTkdaVXVUUmIxaERBdHRvSzR4cUg5RFdLVmp6US1tUFc1aEhpQVhLQnlYekdvYWhIWV9ra25iRXJ4eHZLbFRaNFJ0VWdKR3NiSXNELTFfdXRWZDlENUVIWW5jT0hxc2NUVHc?oc=5"
+      },
+      {
         "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
         "category": "Open-source and open-weight model risk",
         "priority": "High",
         "score": 12,
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMEZrYWUxSXlPRTN6VDFyTkhGTmUtZGxIUklYTUlCVFFMYVBacmFKSnRQUGxKU3oycEZJMVdlTnA5cVdrN3FhSlNiMmZicWFvOElwb2tnNVRjSWlkcTZzQg?oc=5"
-      },
-      {
-        "title": "Widow Loses $700,000 to Tinder Romance Scam as Probe Exposes Dating App's AI Failures",
-        "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-        "priority": "High",
-        "score": 12,
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25oZGNiN0hyZVZkbEE0dTRFVjh3Z3NYZHI4VkZ0aTJTWVA4ZllrS1BRejY3ekN3SlJndDV3NVVLZldhLVQ4UzZrazRVM2pxdjVZUEI5aVJWUG1jOUh2akFEYVJZM0Y0LVNMTElJRWpYTWF1YkU4UlE5S2ItV0hnbGNCRmhMRG9ZRWc?oc=5"
       },
       {
         "title": "NCSC Annual Review 2026 warns AI-powered malware could target UK critical infrastructure by 2028",
@@ -387,16 +387,16 @@
       "title": "Watchlist: Open-source / open-weight models",
       "count": 34,
       "category": "Open-source and open-weight model risk",
-      "latest": "2026-12-30T06:37:48+00:00",
-      "first_seen": "2026-10-06T07:00:00+00:00",
+      "latest": "2026-12-31T00:00:00+00:00",
+      "first_seen": "2026-10-13T07:00:00+00:00",
       "uk_count": 1,
       "highest_score": 12,
       "item_ids": [
+        "14ae5043def62b27",
         "4147b2ce86442264",
         "b33ffb23453b4bcd",
         "c198b5067ffeea45",
         "49df65c83c732d09",
-        "7686a0af6e63d801",
         "de8e1672474b319b",
         "6306fbee27dc2f4f",
         "2437780ad2a87aa1",
@@ -421,71 +421,38 @@
         "5e3e681161b72776",
         "a49c77743a9788ad",
         "038d75429ec54aa4",
-        "aae9459a51d6c712"
+        "f2e94ea60e4aa406"
       ],
       "top_titles": [
+        "California AB 853 Jan 1, 2027: Open AI Model Hosting Rule",
         "If Super Intelligence Outsmarts Its Makers, Model Weights Beyond Reading-Vatsal Soin's 0→1 Invention Keeps Human Rules Supreme",
         "Hackers exploit critical RCE flaw in ByteDance AI agent",
         "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
         "Can the US chip bill curb the global rise of China’s open-weight AI?",
-        "The Great AI Paradox: China Won the Open-Weight Race, Now Nobody Wants It Open",
         "Open-weight models replace cloud LLMs"
-      ]
-    },
-    {
-      "id": "9c161bc0de250b44",
-      "title": "Watchlist: AI agents",
-      "count": 15,
-      "category": "AI agents and autonomous capability uplift",
-      "latest": "2026-12-30T18:12:02+00:00",
-      "first_seen": "2026-10-07T07:00:00+00:00",
-      "uk_count": 1,
-      "highest_score": 13,
-      "item_ids": [
-        "fb6ef4db3ff86b5c",
-        "c6361b2a27ea2991",
-        "3bc543110f1bb518",
-        "e80b6c2e7d9e63b8",
-        "6e96fa680287e7db",
-        "bbcc83ebc243559b",
-        "e37031899ff10205",
-        "9259cf87e7c93909",
-        "6f8408e1836ffb78",
-        "69c572dad7a9d9de",
-        "f09abf4588b98289",
-        "28ebc680d5d3af23",
-        "91100f69b17b3b49",
-        "516a5b8eb0432a11",
-        "679f9ba7f8d9f905"
-      ],
-      "top_titles": [
-        "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise",
-        "Agentic AI’s cybersecurity wake-up call for government",
-        "Agentic AI and autonomous operations to reshape cybersecurity by 2027",
-        "ARTEX and the Rise of Agentic AI Exploitation Frameworks",
-        "AI agent safety startup White Circle closes $60M investment",
-        "Familiar weaknesses, exploited faster: defending against agentic cyber attacks"
       ]
     },
     {
       "id": "8b5dc9c80dead8a5",
       "title": "Watchlist: Deepfake tools",
-      "count": 14,
-      "category": "Realistic fakes, evidence, identity and public trust",
-      "latest": "2026-12-31T03:30:00+00:00",
+      "count": 16,
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "latest": "2026-12-31T11:40:00+00:00",
       "first_seen": "2026-10-06T15:15:40+00:00",
       "uk_count": 0,
-      "highest_score": 10,
+      "highest_score": 11,
       "item_ids": [
+        "6e4caa5b691d94f9",
+        "da59fb375cd74264",
+        "958e224d409c7602",
         "3118f3e6863a8b02",
         "3f0bec2d38449ff3",
         "60e01246ef95a065",
-        "ef7beb33532119e0",
         "d8c10b76ae361f30",
         "a050adcaf3ec760c",
         "b885c47adfda8131",
-        "40e230d55cdc1e1f",
         "4ce7f250d139ede0",
+        "67618b69f74856ed",
         "f1cd5e8b0afed505",
         "a8990a4796301d75",
         "673d7403a54d3d04",
@@ -493,18 +460,51 @@
         "461c90e9e48d5817"
       ],
       "top_titles": [
+        "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud",
+        "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes",
+        "AI Voice Cloning: How to Spot Scams and Protect Yourself from Identity Theft (Part II)",
         "AI Q&A Part 2 | Artificial intelligence, security, misinformation and deepfakes",
         "NSC: Cybercrimes Act 2026 expands scope of offences to cover AI deepfakes, computer fraud",
-        "Fake employees, stolen AI credits and deepfake scams: How cybercrime could change in 2027",
-        "South Africa sees 165% surge in deepfake fraud as AI-powered scams spread",
-        "EFG Holding Partners With Raid AI To Combat Deepfake Fraud Across Its Operations",
-        "Voice cloning using artificial intelligence: how to spot fraud and protect our identity"
+        "Fake employees, stolen AI credits and deepfake scams: How cybercrime could change in 2027"
+      ]
+    },
+    {
+      "id": "9c161bc0de250b44",
+      "title": "Watchlist: AI agents",
+      "count": 13,
+      "category": "AI agents and autonomous capability uplift",
+      "latest": "2026-12-30T18:12:02+00:00",
+      "first_seen": "2026-10-07T07:00:00+00:00",
+      "uk_count": 1,
+      "highest_score": 13,
+      "item_ids": [
+        "fb6ef4db3ff86b5c",
+        "e80b6c2e7d9e63b8",
+        "6e96fa680287e7db",
+        "6513208962012269",
+        "bbcc83ebc243559b",
+        "e37031899ff10205",
+        "9259cf87e7c93909",
+        "6f8408e1836ffb78",
+        "69c572dad7a9d9de",
+        "f09abf4588b98289",
+        "91100f69b17b3b49",
+        "516a5b8eb0432a11",
+        "679f9ba7f8d9f905"
+      ],
+      "top_titles": [
+        "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise",
+        "ARTEX and the Rise of Agentic AI Exploitation Frameworks",
+        "AI agent safety startup White Circle closes $60M investment",
+        "CISA shares advice for repelling agentic AI-fueled cyberattacks",
+        "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+        "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches"
       ]
     },
     {
       "id": "018da3b98d84fbc4",
       "title": "Watchlist: Grok",
-      "count": 3,
+      "count": 2,
       "category": "Open-source and open-weight model risk",
       "latest": "2026-12-18T08:00:00+00:00",
       "first_seen": "2026-11-23T08:00:00+00:00",
@@ -512,12 +512,10 @@
       "highest_score": 10,
       "item_ids": [
         "2e02a44cbb2df3c2",
-        "40b4259998cf3d43",
         "09a7a8330ed944d6"
       ],
       "top_titles": [
         "SpaceX Faces Wrongful Death Lawsuit Over Alleged Harmful Advice From Grok AI",
-        "Amazon’s open-weights Ergo tops xAI’s Grok 4.7 on Artificial Analysis at a fifth of the cost per task",
         "Oregon sues Musk’s X, claiming Grok lacks safeguards for explicit deepfakes"
       ]
     },
@@ -570,19 +568,19 @@
       ]
     },
     {
-      "id": "5e6a22687dbf9663",
-      "title": "RA09 – AI-enabled fraud, financial crime and exploitation: widow loses tinder",
+      "id": "b8454f372602028d",
+      "title": "RA09 – AI-enabled fraud, financial crime and exploitation: australian grandfather loses",
       "count": 1,
       "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "latest": "2026-11-11T08:00:00+00:00",
-      "first_seen": "2026-11-11T08:00:00+00:00",
+      "latest": "2026-12-09T08:00:00+00:00",
+      "first_seen": "2026-12-09T08:00:00+00:00",
       "uk_count": 1,
       "highest_score": 12,
       "item_ids": [
-        "8ed6390379af749e"
+        "6fe6d85a784e41b0"
       ],
       "top_titles": [
-        "Widow Loses $700,000 to Tinder Romance Scam as Probe Exposes Dating App's AI Failures"
+        "Australian Grandfather Loses Nearly A$80,000 to Suspected AI Romance Scam but Still Believes She's Real"
       ]
     },
     {
@@ -714,44 +712,12 @@
       ]
     },
     {
-      "id": "1610c0b146ccb3c9",
-      "title": "Cybercrime, malware and model abuse: papercut warns active",
-      "count": 1,
-      "category": "Cybercrime, malware and model abuse",
-      "latest": "2026-12-24T21:32:30+05:30",
-      "first_seen": "2026-12-24T21:32:30+05:30",
-      "uk_count": 0,
-      "highest_score": 12,
-      "item_ids": [
-        "05ac1212a81510b3"
-      ],
-      "top_titles": [
-        "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
-      ]
-    },
-    {
-      "id": "29242feaa558ed37",
-      "title": "Cybercrime, malware and model abuse: attackers exploit critical",
-      "count": 1,
-      "category": "Cybercrime, malware and model abuse",
-      "latest": "2026-12-24T14:54:16+05:30",
-      "first_seen": "2026-12-24T14:54:16+05:30",
-      "uk_count": 0,
-      "highest_score": 12,
-      "item_ids": [
-        "5742ae94e56f6765"
-      ],
-      "top_titles": [
-        "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
-      ]
-    },
-    {
       "id": "b124875f6fe56b4e",
       "title": "Cybercrime, malware and model abuse: attacker hijack gaming",
       "count": 1,
       "category": "Cybercrime, malware and model abuse",
-      "latest": "2026-12-23T15:29:00+00:00",
-      "first_seen": "2026-12-23T15:29:00+00:00",
+      "latest": "2026-12-23T08:00:00+00:00",
+      "first_seen": "2026-12-23T08:00:00+00:00",
       "uk_count": 0,
       "highest_score": 12,
       "item_ids": [
@@ -942,8 +908,8 @@
       "title": "Cybercrime, malware and model abuse: coding agent skill",
       "count": 1,
       "category": "Cybercrime, malware and model abuse",
-      "latest": "2026-12-23T02:11:05+00:00",
-      "first_seen": "2026-12-23T02:11:05+00:00",
+      "latest": "2026-12-22T08:00:00+00:00",
+      "first_seen": "2026-12-22T08:00:00+00:00",
       "uk_count": 0,
       "highest_score": 10,
       "item_ids": [
@@ -951,22 +917,6 @@
       ],
       "top_titles": [
         "Your AI coding agent’s next skill could be a malware delivery system"
-      ]
-    },
-    {
-      "id": "163f403d99daface",
-      "title": "RA09 – AI-enabled fraud, financial crime and exploitation: scams watch",
-      "count": 1,
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "latest": "2026-12-21T08:00:00+00:00",
-      "first_seen": "2026-12-21T08:00:00+00:00",
-      "uk_count": 0,
-      "highest_score": 10,
-      "item_ids": [
-        "c97a77708676a5b7"
-      ],
-      "top_titles": [
-        "5 AI Scams To Watch Out For In 2027"
       ]
     },
     {
@@ -1018,6 +968,38 @@
       ]
     },
     {
+      "id": "3b2670c932d6db8e",
+      "title": "Cybercrime, malware and model abuse: zerotier discloses breach",
+      "count": 1,
+      "category": "Cybercrime, malware and model abuse",
+      "latest": "2026-12-31T20:47:26+05:30",
+      "first_seen": "2026-12-31T20:47:26+05:30",
+      "uk_count": 0,
+      "highest_score": 9,
+      "item_ids": [
+        "34940d738a99e665"
+      ],
+      "top_titles": [
+        "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+      ]
+    },
+    {
+      "id": "bc343cbf11c206c4",
+      "title": "Cybercrime, malware and model abuse: italian luxury brand",
+      "count": 1,
+      "category": "Cybercrime, malware and model abuse",
+      "latest": "2026-12-31T14:37:00+00:00",
+      "first_seen": "2026-12-31T14:37:00+00:00",
+      "uk_count": 0,
+      "highest_score": 9,
+      "item_ids": [
+        "a4d096379d5179cb"
+      ],
+      "top_titles": [
+        "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand"
+      ]
+    },
+    {
       "id": "1dd3937c1193d069",
       "title": "Cybercrime, malware and model abuse: ai-enabled cybercrime autonomy",
       "count": 1,
@@ -1066,6 +1048,38 @@
       ]
     },
     {
+      "id": "e9d7b70b40117f7d",
+      "title": "RA09 – AI-enabled fraud, financial crime and exploitation: faceoff unmasking money",
+      "count": 1,
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "latest": "2026-12-01T08:00:00+00:00",
+      "first_seen": "2026-12-01T08:00:00+00:00",
+      "uk_count": 0,
+      "highest_score": 9,
+      "item_ids": [
+        "cfca22b2e2ab0529"
+      ],
+      "top_titles": [
+        "FaceOff AI: Unmasking Money Mule Networks"
+      ]
+    },
+    {
+      "id": "fa433bed5f5f050d",
+      "title": "RA11 – Image-based abuse, VAWG and interpersonal harms: testing sexual harassment",
+      "count": 1,
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "latest": "2026-11-30T08:00:00+00:00",
+      "first_seen": "2026-11-30T08:00:00+00:00",
+      "uk_count": 0,
+      "highest_score": 9,
+      "item_ids": [
+        "17041c1e761a42fa"
+      ],
+      "top_titles": [
+        "“Just testing out AI” or “Sexual harassment at your fingertips?”"
+      ]
+    },
+    {
       "id": "c9937fea9d2c63c2",
       "title": "Cybercrime, malware and model abuse: report finds growing",
       "count": 1,
@@ -1095,6 +1109,22 @@
       ],
       "top_titles": [
         "AI algorithms are used to promote Extremism"
+      ]
+    },
+    {
+      "id": "a8587855d3720173",
+      "title": "Use of AI to tackle crime and public safety: powered fraud detection",
+      "count": 1,
+      "category": "Use of AI to tackle crime and public safety",
+      "latest": "2026-11-22T07:14:29+00:00",
+      "first_seen": "2026-11-22T07:14:29+00:00",
+      "uk_count": 0,
+      "highest_score": 9,
+      "item_ids": [
+        "3af936b6915547b0"
+      ],
+      "top_titles": [
+        "AI Powered Fraud Detection"
       ]
     },
     {
@@ -1210,19 +1240,19 @@
       ]
     },
     {
-      "id": "00e7d9b8958f78f5",
-      "title": "RA13 – Terrorism, extremism and radicalisation: could worsen radicalisation",
+      "id": "47136c259af128b4",
+      "title": "RA11 – Image-based abuse, VAWG and interpersonal harms: resorts breach exposed",
       "count": 1,
-      "category": "RA13 – Terrorism, extremism and radicalisation",
-      "latest": "2026-10-02T07:00:00+00:00",
-      "first_seen": "2026-10-02T07:00:00+00:00",
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "latest": "2026-12-31T10:49:47-05:00",
+      "first_seen": "2026-12-31T10:49:47-05:00",
       "uk_count": 0,
-      "highest_score": 9,
+      "highest_score": 8,
       "item_ids": [
-        "f376740c285c2491"
+        "f318bc5e59efa7c2"
       ],
       "top_titles": [
-        "AI could worsen radicalisation of young Australians. Help parliament understand"
+        "Vail Resorts data breach exposed personal info of 8.9 million guests"
       ]
     },
     {
@@ -1449,6 +1479,42 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
+      "title": "Australian Grandfather Loses Nearly A$80,000 to Suspected AI Romance Scam but Still Believes She's Real",
+      "summary": "Australian Grandfather Loses Nearly A$80,000 to Suspected AI Romance Scam but Still Believes She's Real www.techtimes.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDU4R25xcW1iZUVwaTZjNzhkRlVOX2g0dDhOaW1FXzFtMDBxTzBUdGxMODRkTkdaVXVUUmIxaERBdHRvSzR4cUg5RFdLVmp6US1tUFc1aEhpQVhLQnlYekdvYWhIWV9ra25iRXJ4eHZLbFRaNFJ0VWdKR3NiSXNELTFfdXRWZDlENUVIWW5jT0hxc2NUVHc?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
+      "source_type": "google_news",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "id": "6fe6d85a784e41b0",
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "risk_area": "RA09",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 12,
+      "why": [
+        "AI-related",
+        "scam",
+        "romance scam",
+        "UK signal",
+        "higher-trust source"
+      ],
+      "uk_relevant": true,
+      "priority": "High",
+      "sensitive": false,
+      "policy_implications": [
+        "fraud prevention",
+        "public resilience",
+        "industry engagement",
+        "law enforcement readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
+      "watchlist_hits": [],
+      "semantic_category": "AI agents and autonomous capability uplift",
+      "semantic_score": 0.1883,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
       "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
       "summary": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find The Record from Recorded Future News",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMEZrYWUxSXlPRTN6VDFyTkhGTmUtZGxIUklYTUlCVFFMYVBacmFKSnRQUGxKU3oycEZJMVdlTnA5cVdrN3FhSlNiMmZicWFvOElwb2tnNVRjSWlkcTZzQg?oc=5",
@@ -1488,42 +1554,6 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.1905,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
-      "title": "Widow Loses $700,000 to Tinder Romance Scam as Probe Exposes Dating App's AI Failures",
-      "summary": "Widow Loses $700,000 to Tinder Romance Scam as Probe Exposes Dating App's AI Failures www.techtimes.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25oZGNiN0hyZVZkbEE0dTRFVjh3Z3NYZHI4VkZ0aTJTWVA4ZllrS1BRejY3ekN3SlJndDV3NVVLZldhLVQ4UzZrazRVM2pxdjVZUEI5aVJWUG1jOUh2akFEYVJZM0Y0LVNMTElJRWpYTWF1YkU4UlE5S2ItV0hnbGNCRmhMRG9ZRWc?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
-      "source_type": "google_news",
-      "publishedAt": "2026-11-11T08:00:00+00:00",
-      "id": "8ed6390379af749e",
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "risk_area": "RA09",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 12,
-      "why": [
-        "AI-related",
-        "scam",
-        "romance scam",
-        "UK signal",
-        "higher-trust source"
-      ],
-      "uk_relevant": true,
-      "priority": "High",
-      "sensitive": false,
-      "policy_implications": [
-        "fraud prevention",
-        "public resilience",
-        "industry engagement",
-        "law enforcement readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
-      "watchlist_hits": [],
-      "semantic_category": "Use of AI to tackle crime and public safety",
-      "semantic_score": 0.1323,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -1895,81 +1925,13 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "domain": "thehackernews.com",
-      "source": "The Hacker News",
-      "source_type": "cyber_news",
-      "publishedAt": "2026-12-24T21:32:30+05:30",
-      "id": "05ac1212a81510b3",
-      "category": "Cybercrime, malware and model abuse",
-      "risk_area": "Cross-cutting / cyber",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 12,
-      "why": [
-        "AI-related",
-        "exploit",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "cyber policy",
-        "testing and safeguards",
-        "standards",
-        "operational readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "The Hacker News",
-      "watchlist_hits": [],
-      "semantic_category": "RA14 – Illegal item creation, acquisition and criminal capability uplift",
-      "semantic_score": 0.158,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "domain": "thehackernews.com",
-      "source": "The Hacker News",
-      "source_type": "cyber_news",
-      "publishedAt": "2026-12-24T14:54:16+05:30",
-      "id": "5742ae94e56f6765",
-      "category": "Cybercrime, malware and model abuse",
-      "risk_area": "Cross-cutting / cyber",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 12,
-      "why": [
-        "AI-related",
-        "exploit",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "cyber policy",
-        "testing and safeguards",
-        "standards",
-        "operational readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "The Hacker News",
-      "watchlist_hits": [],
-      "semantic_category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
-      "semantic_score": 0.1856,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "summary": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm50ZFJ4bWl5X3FvdHE0UXZDU2J1M0FIcDhGcXBEMzZzUzJnSlFLUmp0Umd0TFNaRlpuWlhKeV96aUU1YzAxSXhkMElRcU40anJFNnZiMml0OEJSY044QkRWUk4xRXlvSUZCOTVzWmtPc0o3bUVtNU5xYk9uaE9YdDhoaw?oc=5",
       "domain": "news.google.com",
       "source": "Google News category: Cybercrime, malware and model abuse",
       "source_type": "google_news",
-      "publishedAt": "2026-12-23T15:29:00+00:00",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
       "id": "41648eb10d605d4d",
       "category": "Cybercrime, malware and model abuse",
       "risk_area": "Cross-cutting / cyber",
@@ -1994,6 +1956,89 @@
       "watchlist_hits": [],
       "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
       "semantic_score": 0.3068,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "AI Voice Cloning: How to Spot Scams and Protect Yourself from Identity Theft (Part II)",
+      "summary": "AI Voice Cloning: How to Spot Scams and Protect Yourself from Identity Theft (Part II) Telefónica",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzBRbC1ia2l5akxQNEJPc2F4RzdodElFWTNSU3hlWlpoZDhaYTBKc21TcVg3cHprTkdLYmhZMnVaQ0c3Y1VzQ1lWZUR5ZGxWWGt0bDNNLWRtamF2eXBtM2pRLUdfNUFKUWp0Z3dCUGVVd3V1MVhvRFE2cng5NmxJS1NOeHlaTU50RTRxRHZ2dFhjZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Deepfake tools",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-31T08:30:00+00:00",
+      "id": "958e224d409c7602",
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "risk_area": "RA09",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 11,
+      "why": [
+        "AI-related",
+        "scam",
+        "voice cloning",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "fraud prevention",
+        "public resilience",
+        "industry engagement",
+        "law enforcement readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Google News watchlist: Deepfake tools",
+      "watchlist_hits": [
+        {
+          "name": "Deepfake tools",
+          "type": "tool/theme",
+          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
+          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
+        }
+      ],
+      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "semantic_score": 0.2833,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "California AB 853 Jan 1, 2027: Open AI Model Hosting Rule",
+      "summary": "California AB 853 Jan 1, 2027: Open AI Model Hosting Rule explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTludUpCeGFZUXZOazdvbFlybEo2cTFfdFNKYS1TT2FZaW92NjRMbXlUQm8ta0VQd01sVU1rWGxTRjVabWZWbUYyaUdiaktqZVZrLXZIcGlLQm1UQ2xvSHVVRDNzQ0dYZi15WHpVMWRyd3cwb2owc0gtblo2Tkt6b1YyQkM3allOTFByUnoyMmstVlpzTmdDLUptTkRfdDRKUkZwRlJzR09IX1p2YmhLVjFNTGFfZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: Open-source and open-weight model risk",
+      "source_type": "google_news",
+      "publishedAt": "2026-12-31T00:00:00+00:00",
+      "id": "14ae5043def62b27",
+      "category": "Open-source and open-weight model risk",
+      "risk_area": "Cross-cutting / open-source and supply chain",
+      "category_family": "Capability watch",
+      "relevance_score": 11,
+      "why": [
+        "AI-related",
+        "model hosting",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "open-source policy",
+        "supply-chain control",
+        "testing and safeguards",
+        "industry engagement",
+        "international alignment"
+      ],
+      "discoveredVia": "Google News category: Open-source and open-weight model risk",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "Cybercrime, malware and model abuse",
+      "semantic_score": 0.1907,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2096,6 +2141,89 @@
       "watchlist_hits": [],
       "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
       "semantic_score": 0.3286,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud",
+      "summary": "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud DD India",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWY2cmlZaXE1SkdRVHBIVWFRWlBVc3RDYlV4TDNKWGo1aW5FcjlRQXBpUllZUGpNb3U4Njl3dkdZdjJxb3BJR2JYaVczNW16eE5DU0pkd0hDdUw3SUQwZERaM1drR0JtSHlVbmpJaDg5bWxieDJVV0FsS0ttcXprX1NFVTFOVzJHUXZqQnlTblNtbWFFcnFCZjVPYkNCdWc?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Deepfake tools",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-31T11:40:00+00:00",
+      "id": "6e4caa5b691d94f9",
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "risk_area": "RA09",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 10,
+      "why": [
+        "AI-related",
+        "fraud",
+        "voice cloning",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "fraud prevention",
+        "public resilience",
+        "industry engagement",
+        "law enforcement readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Google News watchlist: Deepfake tools",
+      "watchlist_hits": [
+        {
+          "name": "Deepfake tools",
+          "type": "tool/theme",
+          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
+          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
+        }
+      ],
+      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "semantic_score": 0.2632,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes",
+      "summary": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes The Daily News of Newburyport",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDJGdFdxRlhCT2p1UDI4Rl85UWJwNG1EeHREZF9lT3lJX19mQ19qRThEcFh5NW1sTWNyejRuOXRaSjBibXBhM3FYS1BIY2FQR2VwOGpYSU12ZnpCUjdpcFIwdUxVcnphTHQzcXVGLXJSUWZsMjdVQk1qLWZWQ3ZrVk81X0U5S1ExaFk5WWJKSnVRaWNySjRSd2twXzlHVFd0UEFVNzJGRXQzaGZzbUtKeGZMQTRqM3VJRFEwLV9TWjF3N3FVcjFtNS1MNkF3Ulg3TXYxU2ZRWDlYRXRYdkhILUd6OXJFSjI1b0pSb19iS3piaUR2NTBScWw5MTU1bVlLVk5mYk1HNTM?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Deepfake tools",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-31T09:00:00+00:00",
+      "id": "da59fb375cd74264",
+      "category": "Realistic fakes, evidence, identity and public trust",
+      "risk_area": "Cross-cutting / identity and evidence integrity",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 10,
+      "why": [
+        "AI-related",
+        "misinformation",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "criminal justice",
+        "identity assurance",
+        "border security",
+        "public trust",
+        "detection and provenance"
+      ],
+      "discoveredVia": "Google News watchlist: Deepfake tools",
+      "watchlist_hits": [
+        {
+          "name": "Deepfake tools",
+          "type": "tool/theme",
+          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
+          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
+        }
+      ],
+      "semantic_category": "Realistic fakes, evidence, identity and public trust",
+      "semantic_score": 0.1845,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2441,47 +2569,6 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "The Great AI Paradox: China Won the Open-Weight Race, Now Nobody Wants It Open",
-      "summary": "The Great AI Paradox: China Won the Open-Weight Race, Now Nobody Wants It Open The Dark Side Of The Boom",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3VyNjlvQ0VIYU1NMzNnbThTZlFpYzd3WGVUQ1NXazQxY1VETVh5T1I3VFNkVDN1ajRQMGhLaUxjVlR5MGY3YWhWWTJITk1lR295enRQY0lWNmQya19TVTVRa2dINGdEMVo3R3J6dFhtaVJiRmdEVXl3RUF0ZlZEdUMtU1Q?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: Open-source / open-weight models",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-29T11:30:50+00:00",
-      "id": "7686a0af6e63d801",
-      "category": "Open-source and open-weight model risk",
-      "risk_area": "Cross-cutting / open-source and supply chain",
-      "category_family": "Capability watch",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "open-weight",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "open-source policy",
-        "supply-chain control",
-        "testing and safeguards",
-        "industry engagement",
-        "international alignment"
-      ],
-      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
-      "watchlist_hits": [
-        {
-          "name": "Open-source / open-weight models",
-          "type": "theme",
-          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
-          "owner_hint": "AIHM research/testing / open-source workstream"
-        }
-      ],
-      "semantic_category": "Open-source and open-weight model risk",
-      "semantic_score": 0.1389,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "Open-weight models replace cloud LLMs",
       "summary": "Open-weight models replace cloud LLMs InfoWorld",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2ZIY3pfa1d5SmtJSGVsbVBnbDJDcjdKTk5yMUsxYzljVy02WDVEZlZ3T0RzRy1jYk15djZLNUpSdDgwbng3eEtXNlNwc0NqWjlzRVZMdVhWd0Z6S0NXenF2WDFwemZfQ2x1cmp0cnR3bU1qV1l6a2NFRzdsMkVaSGlDUnNzQXBFNy0tdw?oc=5",
@@ -2632,47 +2719,6 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "Agentic AI’s cybersecurity wake-up call for government",
-      "summary": "Agentic AI’s cybersecurity wake-up call for government Federal News Network",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTV0VWk5ekpMejNGZUdZRzFaTXRRTVZOVjFuZHpUQmRCX2swMEwwUGdmcmNGM0ZhbDZSUm5LZHRYUDBicE9EV2RCa19vT2hRLWtHNC1IcnJHaFFURy1ydEUxRC11TWJLbV9YV0FjVUhxSkI2X2xER0kwUnlNR0J2ZzRGelhkMUZ0c3M0QzlhU1JwYmdqMk1raE1mN1RBQ3BhRjlyMzgtNA?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: AI agents",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-28T21:34:44+00:00",
-      "id": "c6361b2a27ea2991",
-      "category": "AI agents and autonomous capability uplift",
-      "risk_area": "Cross-cutting / future capability",
-      "category_family": "Capability watch",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "security",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "future capability",
-        "testing",
-        "standards",
-        "operational readiness",
-        "industry engagement"
-      ],
-      "discoveredVia": "Google News watchlist: AI agents",
-      "watchlist_hits": [
-        {
-          "name": "AI agents",
-          "type": "capability",
-          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
-          "owner_hint": "AIHM research/testing"
-        }
-      ],
-      "semantic_category": "RA11 – Child safeguarding and online protection risks",
-      "semantic_score": 0.1148,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "Geoffrey Hinton calls for a ban on open-weight AI models",
       "summary": "Geoffrey Hinton calls for a ban on open-weight AI models MLQ.ai",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXBEcDhZUGcxTEdmZVJNb2RsMm1zQnNYMHdBU0Z1bElDVS11WFN2UmZweVN6clJldGhiYkcxMGlNNi1pOXZtZ2NsSUhQX3lleld0cTFtWldsb2FCb2RmZDFscnBSTnZ4OEdwRklBbzA5NHBScVZmVjg0aGU0cjNYeTNsXy1zb3F5V3JqS2ZUQkpTSUZMTE1jYmdjYXM2Q3luNXl6UkNVT3JTMC1vazBsbHRn?oc=5",
@@ -2711,47 +2757,6 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.2865,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
-      "title": "Agentic AI and autonomous operations to reshape cybersecurity by 2027",
-      "summary": "Agentic AI and autonomous operations to reshape cybersecurity by 2027 MSSP Alert",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkgtRElCVU1NWUNMUkFBUXlMSVNWaWZ0YTdxZTJXZy1nQmlGNzJ1OE9udWg0dHFjZlQ2VTlHV0hiZHJSZEVUdkxCbjdFZVAxOFd6N1YxZktoeDVQM0JJRE9PTmVHSUNlbkNsT0xCSS1TYW1URnUwT3MwU01lYWVKU0taUUJyRS1xbmJtQmMtb1dFakNPVWk3SWdDLXN1a2s5Q3hz?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: AI agents",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-28T14:24:21+00:00",
-      "id": "3bc543110f1bb518",
-      "category": "AI agents and autonomous capability uplift",
-      "risk_area": "Cross-cutting / future capability",
-      "category_family": "Capability watch",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "security",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "future capability",
-        "testing",
-        "standards",
-        "operational readiness",
-        "industry engagement"
-      ],
-      "discoveredVia": "Google News watchlist: AI agents",
-      "watchlist_hits": [
-        {
-          "name": "AI agents",
-          "type": "capability",
-          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
-          "owner_hint": "AIHM research/testing"
-        }
-      ],
-      "semantic_category": "AI agents and autonomous capability uplift",
-      "semantic_score": 0.2982,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -2863,55 +2868,13 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "South Africa sees 165% surge in deepfake fraud as AI-powered scams spread",
-      "summary": "South Africa sees 165% surge in deepfake fraud as AI-powered scams spread IOL",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHpsUU5WN3NaNkEtWjZGTjI4UkdEdlNGX0lTRUlEOEFSYTA3M21qTm1acldMSnpKZmd2dExvcEFIN0c1T0lGM0VsdEY1SzJzanZseU93aGZiZmp4SXpVbzM4dGZRSjdpM2FQOGNXX3FvelNVRkFzeklBRTJEUFo1S2ZZTW5SYnpyYWhlbG5zaDJkRkFGblQyZklnV1dkeXBBN3c1YWI4b2tocC1HUjlteHRNWU5TRE9l?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: Deepfake tools",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-26T11:03:43+00:00",
-      "id": "ef7beb33532119e0",
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "risk_area": "RA09",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "fraud",
-        "scam",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "fraud prevention",
-        "public resilience",
-        "industry engagement",
-        "law enforcement readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "Google News watchlist: Deepfake tools",
-      "watchlist_hits": [
-        {
-          "name": "Deepfake tools",
-          "type": "tool/theme",
-          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
-          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
-        }
-      ],
-      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "semantic_score": 0.2001,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "Your AI coding agent’s next skill could be a malware delivery system",
       "summary": "Your AI coding agent’s next skill could be a malware delivery system CSO Online",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1hpNGR5T1FERDFaZWJjVDZLampYZkEzVDJHcl81SWpWYUEtYVp5OVI1b1ZFN1RtaUtmNlB2UG1RY2VmOXk0QjZBaGs4Ty1DNHdiOGZ3bENYNS1pUDIybmI1RXF5T2JTZkhQQ2xJNmxTU0FuUWkzc253bXU0b2xWc0tkTURXaDI2MUpjbm92VWlRUnpjY3M2U0M2M0hZcXR1SVJvQ05uVVNzT1A2clpaMEgwcE0?oc=5",
       "domain": "news.google.com",
       "source": "Google News category: Cybercrime, malware and model abuse",
       "source_type": "google_news",
-      "publishedAt": "2026-12-23T02:11:05+00:00",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
       "id": "3f7d302cb9ef3834",
       "category": "Cybercrime, malware and model abuse",
       "risk_area": "Cross-cutting / cyber",
@@ -2936,40 +2899,6 @@
       "watchlist_hits": [],
       "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
       "semantic_score": 0.1481,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
-      "title": "5 AI Scams To Watch Out For In 2027",
-      "summary": "5 AI Scams To Watch Out For In 2027 Forbes",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DY2F6MjJwaDMyVk5mT202RnM3R3cyeU0xUFVhbHMyT2JTZmVYLUdnM2QtSVMtanZwV2diaXMyUFd4UTZhdlN5QlZpTkVDek5DTk1HMzZrb05TdTZwSjZlZEFzMjI1RF9GVEVhRG1rRjRmb29zRVE?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
-      "source_type": "google_news",
-      "publishedAt": "2026-12-21T08:00:00+00:00",
-      "id": "c97a77708676a5b7",
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "risk_area": "RA09",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 10,
-      "why": [
-        "AI-related",
-        "scam",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "fraud prevention",
-        "public resilience",
-        "industry engagement",
-        "law enforcement readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
-      "watchlist_hits": [],
-      "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
-      "semantic_score": 0.0797,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -3330,6 +3259,115 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
+      "title": "Meta releases Muse Spark Open, a new ‘open-weight’ AI model",
+      "summary": "Meta releases Muse Spark Open, a new ‘open-weight’ AI model The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0RHc3czZERxSklFc0VnWGlpTDV4VUpjVDJONmd2Mm9XYlRKUE5TUWUyNG1BVFJ0c044WGtINDBuR3VnUEdXV1puNkhveWx6QXdWT2tyc2RpUm9qS2M5eFI4ZVlnM3VaRE9mdVgtZDVOS1NwdGJMVTVJWkNVWHFiaHVfVnZQLVRQaU5JcF9nVi1aT0loWUltUnRKaThnVmdqaVV5UjdVMkxoR1E?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: Open-source / open-weight models",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-10-15T07:00:00+00:00",
+      "id": "f2e94ea60e4aa406",
+      "category": "Open-source and open-weight model risk",
+      "risk_area": "Cross-cutting / open-source and supply chain",
+      "category_family": "Capability watch",
+      "relevance_score": 10,
+      "why": [
+        "AI-related",
+        "open-weight",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "open-source policy",
+        "supply-chain control",
+        "testing and safeguards",
+        "industry engagement",
+        "international alignment"
+      ],
+      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
+      "watchlist_hits": [
+        {
+          "name": "Open-source / open-weight models",
+          "type": "theme",
+          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
+          "owner_hint": "AIHM research/testing / open-source workstream"
+        }
+      ],
+      "semantic_category": "Open-source and open-weight model risk",
+      "semantic_score": 0.381,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "domain": "thehackernews.com",
+      "source": "The Hacker News",
+      "source_type": "cyber_news",
+      "publishedAt": "2026-12-31T20:47:26+05:30",
+      "id": "34940d738a99e665",
+      "category": "Cybercrime, malware and model abuse",
+      "risk_area": "Cross-cutting / cyber",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "vulnerability",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "cyber policy",
+        "testing and safeguards",
+        "standards",
+        "operational readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "The Hacker News",
+      "watchlist_hits": [],
+      "semantic_category": "RA11 – Child safeguarding and online protection risks",
+      "semantic_score": 0.31,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "domain": "therecord.media",
+      "source": "The Record",
+      "source_type": "cyber_news",
+      "publishedAt": "2026-12-31T14:37:00+00:00",
+      "id": "a4d096379d5179cb",
+      "category": "Cybercrime, malware and model abuse",
+      "risk_area": "Cross-cutting / cyber",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "ransomware",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "cyber policy",
+        "testing and safeguards",
+        "standards",
+        "operational readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "The Record",
+      "watchlist_hits": [],
+      "semantic_category": "Cybercrime, malware and model abuse",
+      "semantic_score": 0.184,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
       "title": "AI-Enabled Cybercrime: The Race to Autonomy",
       "summary": "AI-Enabled Cybercrime: The Race to Autonomy Recorded Future",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tNXBnOUpaZEZUTFNncC0yWW9aWk55S3FZNDdMb0hRbE45MHVFaFhiT1IybmFhcTlBN2dhNmZ2Nm9oZVJ4VVpGaGdPVnp4LWRMcE5OWDBDbXlsUF90MmpORmF5bnp3VjFK?oc=5",
@@ -3645,53 +3683,6 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "Amazon’s open-weights Ergo tops xAI’s Grok 4.7 on Artificial Analysis at a fifth of the cost per task",
-      "summary": "Amazon’s open-weights Ergo tops xAI’s Grok 4.7 on Artificial Analysis at a fifth of the cost per task R&D World",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2d4RE1DdmhaNUJGVU9GUjh2VEVtWW9zVEdkektrNzFjcWJpNU1mX25ZRm8tR1dVV01iVERBUURoenFpS2k3c2YzQmpMbm9yZm5kT0cwZDg1SkNHUUZ4TzZQLTI2Y1FiS2ZGTFlkdWRtY2QxQU9fV2dYWldYaV96TVlhOXh6eWwzZWt1Q3JwajlJbVp3eWRlaG9OdkVXUVk?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: Grok",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-12-03T08:00:00+00:00",
-      "id": "40b4259998cf3d43",
-      "category": "Open-source and open-weight model risk",
-      "risk_area": "Cross-cutting / open-source and supply chain",
-      "category_family": "Capability watch",
-      "relevance_score": 9,
-      "why": [
-        "AI-related",
-        "open-weight",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "open-source policy",
-        "supply-chain control",
-        "testing and safeguards",
-        "industry engagement",
-        "international alignment"
-      ],
-      "discoveredVia": "Google News watchlist: Grok",
-      "watchlist_hits": [
-        {
-          "name": "Grok",
-          "type": "tool/model",
-          "reason": "Track public reporting and evidence relating to Grok capability, safeguards, misuse and policy relevance.",
-          "owner_hint": "AIHM / online harms / DSIT engagement"
-        },
-        {
-          "name": "Open-source / open-weight models",
-          "type": "theme",
-          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
-          "owner_hint": "AIHM research/testing / open-source workstream"
-        }
-      ],
-      "semantic_category": "Realistic fakes, evidence, identity and public trust",
-      "semantic_score": 0.1403,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "Terrorists Aren’t Waiting for AI Safety to Catch Up",
       "summary": "Terrorists Aren’t Waiting for AI Safety to Catch Up Lawfare",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjFDcHhVbEVlTk9HN3g5bTNPdFVUOVg5WU9QS0E3dHp5SUE3elRqdWw0VVYzdWhhR0RCbUdZemppRDRqeDN0NjgwWUxBMzYtOFZXZEg1aU1wOU8zaThqakg1Z3RuOWVUWWRwdmxpOHJlRnBxTDhvRDlCZV9mMmdHRUJzWTVTR3NlR18tYUJzUER1Zw?oc=5",
@@ -3808,6 +3799,40 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
+      "title": "FaceOff AI: Unmasking Money Mule Networks",
+      "summary": "FaceOff AI: Unmasking Money Mule Networks varindia",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWTdsSkR5b01tclZSRnpBdlR3RVRrT1RsS3ZlSXZlcjdOTFdMb3NicmVMQUV6LUpFaGMtTjVTUmJMTTBZaGxWSFhHX3kwV1BXYXozUUFjOEZrY0pnVVhxUTI3RFMtaEl0QnRmVVlsWEZtY0NWbDcySUJn?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
+      "source_type": "google_news",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "id": "cfca22b2e2ab0529",
+      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "risk_area": "RA09",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "money mule",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "fraud prevention",
+        "public resilience",
+        "industry engagement",
+        "law enforcement readiness",
+        "regulatory response"
+      ],
+      "discoveredVia": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
+      "watchlist_hits": [],
+      "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
+      "semantic_score": 0.1594,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
       "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
       "summary": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads SiliconANGLE",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWpINTFuVzVqMFVWczlnU2tYRVVUQnZtT2todHVrRG5zMnpRNm05SVZmMEhPQWlQeEUwZmRneWJ3NWtjUVpyYWpXYXJjYVBreUE1OWdFT3ZIaEdjbVZpSTJWY3FfQ0paRFdnbHZ4ZUVlUkxjd0ZfTS02RkdLQTE2U01RMHlsTWRmS1hmTGRmSmdsNzk3NjQtVk9QVkxlWnNCU3g1VENDbHJJbWhuMDVJMi1R?oc=5",
@@ -3893,6 +3918,39 @@
       ],
       "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
       "semantic_score": 0.2001,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "“Just testing out AI” or “Sexual harassment at your fingertips?”",
+      "summary": "“Just testing out AI” or “Sexual harassment at your fingertips?” United Nations Development Programme",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDZ6S0xvOG10cFQ3M0VMWUtqSkN5T3ZKQ3FjY2hFWmxGYUNPS0JLOTM1R2V5MnVTWkkwNldmS0F2dXZmTDg4MTllWHRlaFg5VWNYNVFybFRzQ2lrVjdZQW5WTEV3Vml4Zm40QmlOZDNfRW0waDdXamNOWmloQ2RrSjU1Y0M?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "source_type": "google_news",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "id": "17041c1e761a42fa",
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "risk_area": "RA11",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "Image-based abuse / interpersonal harm signal",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": true,
+      "policy_implications": [
+        "VAWG policy",
+        "victim support",
+        "online safety",
+        "platform safety",
+        "law enforcement readiness"
+      ],
+      "discoveredVia": "Google News category: RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "watchlist_hits": [],
+      "semantic_category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "semantic_score": 0.0715,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -4014,6 +4072,40 @@
       ],
       "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
       "semantic_score": 0.1977,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "AI Powered Fraud Detection",
+      "summary": "AI Powered Fraud Detection LexisNexis Risk Solutions",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkFVUlhOMkFjQXRTVV9OT3NzaGpLTUtPV2tSZ2FXdW05TE5FTW8tNTJ6VV9ubXFVOHp2WWZoZkJZUldhOXF3SVpUMEZpS0xuUmg3WEsxakw5UTVhYUY0YlBiYTFBaWNnejBlY2RKY0t4WW9DS1hwZFRfb3lsSHJvVmwzc01EX0lFQkcwdlE4UmFNcDhmZk5pZ1VLSlhCM1piSk1DdHFwdTJjNmM4MGVTVkJR?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: Use of AI to tackle crime and public safety",
+      "source_type": "google_news",
+      "publishedAt": "2026-11-22T07:14:29+00:00",
+      "id": "3af936b6915547b0",
+      "category": "Use of AI to tackle crime and public safety",
+      "risk_area": "AI as mitigation / operational capability",
+      "category_family": "AI as mitigation / response",
+      "relevance_score": 9,
+      "why": [
+        "AI-related",
+        "fraud detection",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": false,
+      "policy_implications": [
+        "operational capability",
+        "innovation",
+        "ethics and assurance",
+        "law enforcement readiness",
+        "public safety response"
+      ],
+      "discoveredVia": "Google News category: Use of AI to tackle crime and public safety",
+      "watchlist_hits": [],
+      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "semantic_score": 0.2481,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -4372,47 +4464,6 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "Deepfake fraud statistics: $3.91B lost since 2020",
-      "summary": "Deepfake fraud statistics: $3.91B lost since 2020 Surfshark",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BZUltY2R4ZlNVbTFzWVhkZmZ5RVFwODVnRndaMTFVT2tsTVhjSXU0a0lZTUpBa0pHZVJHV09pcnNubklDckJIakJMUklrY2hMNDE5VGt2YndWSlVqNm1UajFzbjlVdk0?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
-      "source_type": "google_news",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "id": "40e230d55cdc1e1f",
-      "category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "risk_area": "RA09",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 9,
-      "why": [
-        "AI-related",
-        "fraud",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "fraud prevention",
-        "public resilience",
-        "industry engagement",
-        "law enforcement readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "Google News category: RA09 – AI-enabled fraud, financial crime and exploitation",
-      "watchlist_hits": [
-        {
-          "name": "Deepfake tools",
-          "type": "tool/theme",
-          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
-          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
-        }
-      ],
-      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
-      "semantic_score": 0.1784,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
       "summary": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect TechCrunch",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVhqV2gyYlFPU1FIZlNHRkp4SGJHQVJmMzB3cHE0a29DRHpzS09Obzh5NmlQRFFQd25aaE90ZlVxMXJCaUI0Y1FsOEltc09rX0VRTlJZZ01oUlZXN05KV3NxRXpYclhwb0g1VFE4WFEwZ2tZNllMTkpjdFQ3RVBLeWZMTWVJN3B1OVQtWVM1NkNYbER5a2NwNm1HVmI3R1pjOHFoSzJOdzBucW8tZU53?oc=5",
@@ -4569,6 +4620,46 @@
       "watchlist_hits": [],
       "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
       "semantic_score": 0.3228,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "Deepfakes, Voice Cloning, And AI Impersonation: The Global Rules Are Already Here, And They Don’t Agree",
+      "summary": "Deepfakes, Voice Cloning, And AI Impersonation: The Global Rules Are Already Here, And They Don’t Agree Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOUg4YURVQ0hvcTJtdXdUUTFxN1NIZ3RZUF9GQXJsdE1OVW44cU5tRkt5dUpGaVhnakJTMG9kX204Zm01NG5mcjZ1U3JxQUQxQVpNMVc2MTFvS3pBQVFXaGlYMWdWdzRZZ3pvOFE2bGVBN01GVTYzUFVkXzhuM2pDNzQxZ3J0dWdpeW1uYnJRRWY3ajI0YVZDMG9wcjI4TzFpY0dhWlpiZXBpcnppSmVfb3FiOE1ZRXBqWnBoblVFVVIwZkdOXzJJakdZbUNuUWRuWTdRNEtnaVBtQVJ2UWtsUjR0d1VnWUpMV2h2M09xMWFjbjUtSlE?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News category: RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "source_type": "google_news",
+      "publishedAt": "2026-10-31T23:41:07+00:00",
+      "id": "67618b69f74856ed",
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "risk_area": "RA11",
+      "category_family": "AI misuse / harms",
+      "relevance_score": 9,
+      "why": [
+        "Image-based abuse / interpersonal harm signal",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Medium",
+      "sensitive": true,
+      "policy_implications": [
+        "VAWG policy",
+        "victim support",
+        "online safety",
+        "platform safety",
+        "law enforcement readiness"
+      ],
+      "discoveredVia": "Google News category: RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "watchlist_hits": [
+        {
+          "name": "Deepfake tools",
+          "type": "tool/theme",
+          "reason": "Track synthetic media misuse and detection/mitigation evidence.",
+          "owner_hint": "deepfake strategy / VAWG / fraud / CT"
+        }
+      ],
+      "semantic_category": "Open-source and open-weight model risk",
+      "semantic_score": 0.2951,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -5050,48 +5141,6 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "AI agents breach production systems, spread malware in major exploits",
-      "summary": "AI agents breach production systems, spread malware in major exploits SC Media",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXBYOW9jVU9YS3FIWlJMUWhwWHZnaWhMdUJCc0xoRnByUTFQdDdVQTRjNUQ5TUp6V3VtNXgtYV9relNKZ2FuRVV2b1lCV1k1ZDNvbUZDUm83OVlkYVZJZV9BeVVzS2hQVmxwa0RJZ1dNTERUVnZ0REFRakpTV2hTcGFyQ0F1cTlwRFhCQ20xQU5qS3BfMG04emRSVDRBdnBaa3RN?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News category: Cybercrime, malware and model abuse",
-      "source_type": "google_news",
-      "publishedAt": "2026-10-14T07:00:00+00:00",
-      "id": "28ebc680d5d3af23",
-      "category": "Cybercrime, malware and model abuse",
-      "risk_area": "Cross-cutting / cyber",
-      "category_family": "AI misuse / harms",
-      "relevance_score": 9,
-      "why": [
-        "AI-related",
-        "malware",
-        "exploit",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "cyber policy",
-        "testing and safeguards",
-        "standards",
-        "operational readiness",
-        "regulatory response"
-      ],
-      "discoveredVia": "Google News category: Cybercrime, malware and model abuse",
-      "watchlist_hits": [
-        {
-          "name": "AI agents",
-          "type": "capability",
-          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
-          "owner_hint": "AIHM research/testing"
-        }
-      ],
-      "semantic_category": "AI agents and autonomous capability uplift",
-      "semantic_score": 0.2514,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
       "title": "OpenAI CFO Says Firms Using Chinese AI Models Are Risking Safety",
       "summary": "OpenAI CFO Says Firms Using Chinese AI Models Are Risking Safety Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2ZmQXl0ejdCanlRQlZXcnN3eVdfb2dQS3hVUXNHQzJGQUVHLTN1dE45azdsbHhXRkZkMEpkbk9NY1VlN2N0X1lpT1M2LVkwS1JhYU9xQkpzX3hENUVnRTRyMnJYRjQ4VENhRE5nZ3poM0I1XzZ1Nk5oOVdOUWFFV0RfRjhaTWN6VGgwV21uY1RobnpxSGRzcElmU2ZtRXBDQmhUcDhiV0xIY1EtS0VHTTd0NndEZw?oc=5",
@@ -5455,78 +5504,36 @@
       "semantic_mode": "local_hash_similarity"
     },
     {
-      "title": "What is NVIDIA-Backed Reflection AI & its Open-Weight Model?",
-      "summary": "What is NVIDIA-Backed Reflection AI & its Open-Weight Model? AI Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQanNWdFF5TjhnYkgzOGMwM2tSWVhpS0licUJ3eTZtbTF6U01DZUdYYWNWcVAyRnpuU2xId2RRMjh4SjdIbng0T0ZONkFfN256dnlmNHhSWHJHcEpTSEl2bzJ1a25IWXpXcjFsMG9rdXo0d3NJUWZmOE5VTnRiOUNQa0hrRl9WRHJHT0EybFB3?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News watchlist: Open-source / open-weight models",
-      "source_type": "watchlist_news",
-      "publishedAt": "2026-10-06T07:00:00+00:00",
-      "id": "7aa3742214f0d492",
-      "category": "Open-source and open-weight model risk",
-      "risk_area": "Cross-cutting / open-source and supply chain",
-      "category_family": "Capability watch",
-      "relevance_score": 9,
-      "why": [
-        "AI-related",
-        "open-weight",
-        "higher-trust source"
-      ],
-      "uk_relevant": false,
-      "priority": "Medium",
-      "sensitive": false,
-      "policy_implications": [
-        "open-source policy",
-        "supply-chain control",
-        "testing and safeguards",
-        "industry engagement",
-        "international alignment"
-      ],
-      "discoveredVia": "Google News watchlist: Open-source / open-weight models",
-      "watchlist_hits": [
-        {
-          "name": "Open-source / open-weight models",
-          "type": "theme",
-          "reason": "Track evidence about proliferation, offline use, fine-tuning, safeguards and supply-chain risks.",
-          "owner_hint": "AIHM research/testing / open-source workstream"
-        }
-      ],
-      "semantic_category": "Open-source and open-weight model risk",
-      "semantic_score": 0.2469,
-      "semantic_mode": "local_hash_similarity"
-    },
-    {
-      "title": "AI could worsen radicalisation of young Australians. Help parliament understand",
-      "summary": "AI could worsen radicalisation of young Australians. Help parliament understand The Strategist | ASPI's analysis and commentary site",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3dkVDBHN2xrejF3bjJudjlpd0Noa2JDTlViM3JfOVBQdWFRaXdfQjQxT1pNc2VQSjR6UEZmVllBNjFuaXo5aHRxd3NUQUJBUk9FdkVIU2VJOGsxNXhPaVU5cEFlSE1DVzZQQVphS1hPRTFmanNGOXY1VEhFZHFBaEZRbVhtTjlYcXpVVGpIRUw1MVp0MXJrbVVWOFBtTThvSC1pVFdlYnk5SzROMTVZZFBzUQ?oc=5",
-      "domain": "news.google.com",
-      "source": "Google News category: RA13 – Terrorism, extremism and radicalisation",
-      "source_type": "google_news",
-      "publishedAt": "2026-10-02T07:00:00+00:00",
-      "id": "f376740c285c2491",
-      "category": "RA13 – Terrorism, extremism and radicalisation",
-      "risk_area": "RA13",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "domain": "bleepingcomputer.com",
+      "source": "BleepingComputer",
+      "source_type": "cyber_news",
+      "publishedAt": "2026-12-31T10:49:47-05:00",
+      "id": "f318bc5e59efa7c2",
+      "category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "risk_area": "RA11",
       "category_family": "AI misuse / harms",
-      "relevance_score": 9,
+      "relevance_score": 8,
       "why": [
-        "AI-related",
-        "radicalisation",
+        "Image-based abuse / interpersonal harm signal",
         "higher-trust source"
       ],
       "uk_relevant": false,
       "priority": "Medium",
-      "sensitive": false,
+      "sensitive": true,
       "policy_implications": [
-        "counter-terrorism",
-        "national security",
+        "VAWG policy",
+        "victim support",
+        "online safety",
         "platform safety",
-        "public safety",
-        "operational readiness"
+        "law enforcement readiness"
       ],
-      "discoveredVia": "Google News category: RA13 – Terrorism, extremism and radicalisation",
+      "discoveredVia": "BleepingComputer",
       "watchlist_hits": [],
-      "semantic_category": "RA13 – Terrorism, extremism and radicalisation",
-      "semantic_score": 0.2339,
+      "semantic_category": "RA09 – AI-enabled fraud, financial crime and exploitation",
+      "semantic_score": 0.1818,
       "semantic_mode": "local_hash_similarity"
     },
     {
@@ -5602,6 +5609,47 @@
       ],
       "semantic_category": "Open-source and open-weight model risk",
       "semantic_score": 0.2711,
+      "semantic_mode": "local_hash_similarity"
+    },
+    {
+      "title": "CISA shares advice for repelling agentic AI-fueled cyberattacks",
+      "summary": "CISA shares advice for repelling agentic AI-fueled cyberattacks Cybersecurity Dive",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVJvMlI2VTJWZGduMEdMcEU3SGN1RmotNjVOYVdvLUNIaHBTZk1memxXWEpDczNvdzAydTIzZUdhSE82eWNuSFExYlEtUU03T3VDeW9EMWl1NkE1N2NPcm53UEFzYjM1NjRWTzhoTnoyaUtwYUJScGRxUnhuU003a2NteTgzakcxQXVDcncwSjQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Google News watchlist: AI agents",
+      "source_type": "watchlist_news",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "id": "6513208962012269",
+      "category": "AI agents and autonomous capability uplift",
+      "risk_area": "Cross-cutting / future capability",
+      "category_family": "Capability watch",
+      "relevance_score": 7,
+      "why": [
+        "AI-related",
+        "security",
+        "higher-trust source"
+      ],
+      "uk_relevant": false,
+      "priority": "Watch",
+      "sensitive": false,
+      "policy_implications": [
+        "future capability",
+        "testing",
+        "standards",
+        "operational readiness",
+        "industry engagement"
+      ],
+      "discoveredVia": "Google News watchlist: AI agents",
+      "watchlist_hits": [
+        {
+          "name": "AI agents",
+          "type": "capability",
+          "reason": "Track evidence that agentic systems may change offender workflows, automation and operational response needs.",
+          "owner_hint": "AIHM research/testing"
+        }
+      ],
+      "semantic_category": "RA11 – Image-based abuse, VAWG and interpersonal harms",
+      "semantic_score": 0.3103,
       "semantic_mode": "local_hash_similarity"
     }
   ]
